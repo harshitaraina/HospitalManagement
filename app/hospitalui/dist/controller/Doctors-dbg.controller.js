@@ -11,6 +11,10 @@ sap.ui.define([
 
     return Controller.extend("hospitalui.controller.Doctors", {
         onInit() {
+            const oImageModel = new sap.ui.model.json.JSONModel({
+                hospitalImage: sap.ui.require.toUrl("hospitalui/images/hospital.png")
+            });
+            this.getView().setModel(oImageModel, "imageModel");
             this._pBookAppointmentDialog = Fragment.load({
                 id: this.getView().getId(),
                 name: "hospitalui.view.fragments.BookAppointmentDialog",

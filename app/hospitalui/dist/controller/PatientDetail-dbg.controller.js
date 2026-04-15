@@ -33,6 +33,18 @@ sap.ui.define([
                 this._oAppointmentDialog = oDialog;
                 return oDialog;
             });
+            const sPhotoFileName = this.getView().getModel("patient").getProperty("/photoFileName");
+
+            const sImagePath = sPhotoFileName
+                ? sap.ui.require.toUrl("hospitalui/images/" + sPhotoFileName)
+                : sap.ui.require.toUrl("hospitalui/images/default.png");
+
+            const oImageModel = new sap.ui.model.json.JSONModel({
+                hospitalImage: sap.ui.require.toUrl("hospitalui/images/hospital.png"),
+                personImage: sImagePath
+            });
+
+            this.getView().setModel(oImageModel, "imageModel");
         },
 
         async _onObjectMatched(oEvent) {
@@ -63,6 +75,14 @@ sap.ui.define([
                     ...oPatient,
                     appointments: aAppointmentsWithDoctor
                 });
+
+                const sPhotoFileName = this.getView().getModel("patient").getProperty("/photoFileName");
+
+                const sImagePath = sPhotoFileName && sPhotoFileName.trim()
+                    ? sap.ui.require.toUrl("hospitalui/images/" + sPhotoFileName.trim())
+                    : sap.ui.require.toUrl("hospitalui/images/default.png");
+
+                this.getView().getModel("imageModel").setProperty("/personImage", sImagePath);
 
                 const iTotal = aAppointmentsWithDoctor.length;
                 const iCompleted = aAppointmentsWithDoctor.filter((o) => o.status === "C").length;

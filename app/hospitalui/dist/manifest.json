@@ -23,6 +23,19 @@
 					"odataVersion": "4.0"
 				}
 			}
+		},
+		"crossNavigation": {
+			"inbounds": {
+				"ZHRHOSPITAL-Manage": {
+					"semanticObject": "ZHRHOSPITAL",
+					"action": "Manage",
+					"title": "{{appTitle}}",
+					"signature": {
+						"parameters": {},
+						"additionalParameters": "allowed"
+					}
+				}
+			}
 		}
 	},
 	"sap.cloud": {

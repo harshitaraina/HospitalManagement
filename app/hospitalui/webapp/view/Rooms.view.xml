@@ -14,7 +14,7 @@
 
                 <HBox alignItems="Center">
                     <Image
-                        src="images/hospital.png"
+                        src="{imageModel>/hospitalImage}"
                         width="150px"
                         height="150px"
                         class="sapUiSmallMarginEnd" />

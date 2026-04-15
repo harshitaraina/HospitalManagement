@@ -14,6 +14,10 @@ sap.ui.define([
         formatter: formatter,
 
         onInit() {
+            const oImageModel = new sap.ui.model.json.JSONModel({
+                hospitalImage: sap.ui.require.toUrl("hospitalui/images/hospital.png")
+            });
+            this.getView().setModel(oImageModel, "imageModel");
             this._pRoomHistoryDialog = Fragment.load({
                 id: this.getView().getId(),
                 name: "hospitalui.view.fragments.RoomHistoryDialog",

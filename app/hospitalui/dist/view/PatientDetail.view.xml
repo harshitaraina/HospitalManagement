@@ -15,7 +15,7 @@
 
                 <HBox alignItems="Center">
                     <Image
-                        src="images/hospital.png"
+                        src="{imageModel>/hospitalImage}"
                         width="150px"
                         height="150px"
                         class="sapUiSmallMarginEnd" />
@@ -53,7 +53,7 @@
 
                     <VBox alignItems="Center">
                         <Image
-                            src="{= %{patient>/photoFileName} ? 'images/' + %{patient>/photoFileName} : 'images/default.png' }"
+                            src="{imageModel>/personImage}"
                             width="180px"
                             height="180px"
                             decorative="false"
