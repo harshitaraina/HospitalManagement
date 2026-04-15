@@ -1,0 +1,31 @@
+{
+  "xsappname": "HospitalManagement_auth",
+  "tenant-mode": "dedicated",
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.ZAdmin",
+      "description": "Scope for Admin access"
+    },
+    {
+      "name": "$XSAPPNAME.ZUser",
+      "description": "Scope for General User access"
+    }
+  ],
+  "attributes": [],
+  "role-templates": [
+    {
+      "name": "ZAdmin",
+      "description": "Admin role",
+      "scope-references": [
+        "$XSAPPNAME.ZAdmin"
+      ]
+    },
+    {
+      "name": "ZUser",
+      "description": "General User role",
+      "scope-references": [
+        "$XSAPPNAME.ZUser"
+      ]
+    }
+  ]
+}

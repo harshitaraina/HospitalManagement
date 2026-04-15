@@ -1,0 +1,8 @@
+ID,medicineName,dosage,quantity,durationDays,pricePerUnit,instructions,isAntibiotic,treatment_ID
+med11111-1111-1111-1111-111111111111,Paracetamol,"1 tablet twice daily",10,5,5.00,"After food",false,trt11111-1111-1111-1111-111111111111
+med11112-1111-1111-1111-111111111112,Azithromycin,"1 tablet daily",3,3,20.00,"After breakfast",true,trt11111-1111-1111-1111-111111111111
+med11113-1111-1111-1111-111111111113,Vitamin C,"1 tablet daily",7,7,3.00,"Any time",false,trt11111-1111-1111-1111-111111111111
+med33331-3333-3333-3333-333333333331,Calcium Supplement,"1 tablet daily",15,15,8.00,"After dinner",false,trt33333-3333-3333-3333-333333333333
+med33332-3333-3333-3333-333333333332,Pain Relief Gel,"Apply twice daily",1,10,75.00,"Apply on affected area",false,trt33333-3333-3333-3333-333333333333
+med66661-6666-6666-6666-666666666661,ORS,"2 sachets daily",4,2,12.00,"Mix in water",false,trt66666-6666-6666-6666-666666666666
+med66662-6666-6666-6666-666666666662,Ondansetron,"1 tablet daily",5,5,15.00,"Before meals",false,trt66666-6666-6666-6666-666666666666

@@ -1,0 +1,55 @@
+.dashboardHeader {
+    background: #bfe6fb;
+    padding: 1.5rem;
+    /* border-radius: 0.75rem; */
+}
+
+.hospitalTitle {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.boldText {
+    font-weight: bold;
+
+}
+
+.dashboard {
+    text-align: center;
+    width: 100%; 
+    font-size: 1.2rem;
+     font-weight: bold;
+    /* font-family: 'Courier New', Courier, monospace; */
+    
+}
+
+.tileShadow {
+    box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.12);
+    border-radius: 1rem;
+}
+
+.doctorCard {
+    width: 280px;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.12);
+    background: white;
+}
+
+.patientHeaderBox {
+    background: #e4e0e0;
+    padding: 1.2rem;
+    border-radius: 1rem;
+}
+
+.bloodGroupText {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #b74d4d;
+}
+
+.patientname {
+    font-weight: bold;
+    font-size: 2.2rem;
+    color: #260e0e;
+}

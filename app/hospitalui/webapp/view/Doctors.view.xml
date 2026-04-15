@@ -1,0 +1,94 @@
+<mvc:View
+    controllerName="hospitalui.controller.Doctors"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+
+    <Page title="Doctors" showNavButton="true" navButtonPress=".onNavBack">
+        <content>
+        <HBox
+                alignItems="Center"
+                justifyContent="SpaceBetween"
+                class="dashboardHeader sapUiSmallMarginBottom">
+
+                <HBox alignItems="Center">
+                    <Image
+                        src="images/hospital.png"
+                        width="150px"
+                        height="150px"
+                        class="sapUiSmallMarginEnd" />
+
+                    <VBox>
+                        <Title text="HR Multispeciality Hospital" level="H1" class="hospitalTitle" />
+                        <Text text="• 24x7 Emergency Care" class="boldText" />
+                        <Text text="L&amp;T Business Park, Sector 27D, Mathura Road" class="sapUiTinyMarginTop" />
+                        <Text text="Faridabad, Haryana" />
+                        <Text text="121003" />
+                    </VBox>
+                </HBox>
+
+                <VBox alignItems="End">
+                    <Text text="Contact: +91 9876543210" />
+                    <Text text="Email: info@citycare.com" />
+                </VBox>
+            </HBox>
+            <VBox class="sapUiSmallMargin">
+
+               
+                <OverflowToolbar>
+                    <Title text="Doctors Directory" level="H2" />
+                </OverflowToolbar>
+
+                <SearchField
+                    id="doctorSearchField"
+                    width="100%"
+                    placeholder="Search by doctor name or specialization"
+                    liveChange=".onDoctorSearch"
+                    class="sapUiSmallMarginTop sapUiSmallMarginBottom" />
+
+                <FlexBox id="doctorCardsBox" wrap="Wrap" renderType="Div" items="{path: '/Doctors'}">
+                    <items>
+                        <VBox class="doctorCard sapUiSmallMarginEnd sapUiSmallMarginBottom">
+                            <items>
+                                <ObjectIdentifier title="{fullName}" text="{specialization}" />
+
+                                <HBox class="sapUiTinyMarginTop" justifyContent="SpaceBetween">
+                                    <Text text="Experience" />
+                                    <Text text="{experienceYears} Years" />
+                                </HBox>
+
+                                <HBox class="sapUiTinyMarginTop" justifyContent="SpaceBetween">
+                                    <Text text="Fee" />
+                                    <Text text="{consultationFee}" />
+                                </HBox>
+
+                                <HBox class="sapUiTinyMarginTop" justifyContent="SpaceBetween">
+                                    <Text text="Phone" />
+                                    <Text text="{phone}" />
+                                </HBox>
+
+                                <HBox class="sapUiTinyMarginTop" justifyContent="SpaceBetween">
+                                    <Text text="Email" />
+                                    <Text text="{email}" />
+                                </HBox>
+
+                                <HBox class="sapUiSmallMarginTop" justifyContent="SpaceBetween" alignItems="Center">
+                                    <ObjectStatus
+                                        text="{= %{isAvailable} ? 'Available' : 'Not Available' }"
+                                        state="{= %{isAvailable} ? 'Success' : 'Error' }" />
+                                    <Button
+                                        text="Book Appointment"
+                                        type="Emphasized"
+                                        enabled="{isAvailable}"
+                                        press=".onBookAppointmentPress" />
+                                </HBox>
+                            </items>
+                        </VBox>
+                    </items>
+                </FlexBox>
+
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

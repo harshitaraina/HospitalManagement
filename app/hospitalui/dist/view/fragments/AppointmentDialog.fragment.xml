@@ -1,0 +1,107 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form">
+    <Dialog title="Appointment Details" contentWidth="700px" contentHeight="500px" draggable="true" resizable="true">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <Panel headerText="Appointment Information">
+                    <content>
+                        <f:SimpleForm layout="ResponsiveGridLayout" editable="false">
+                            <Label text="Date &amp; Time" />
+                            <Text text="{path: 'appointment>/appointmentDateTime', formatter: '.formatter.formatDateTime'}" />
+
+                            <Label text="Visit Reason" />
+                            <Text text="{appointment>/visitReason}" />
+
+                            <Label text="Symptoms" />
+                            <Text text="{appointment>/symptoms}" />
+
+                            <Label text="Status" />
+                            <ObjectStatus
+                                text="{path: 'appointment>/status', formatter: '.formatter.appointmentStatusText'}"
+                                state="{path: 'appointment>/status', formatter: '.formatter.appointmentStatusState'}" />
+
+                            <Label text="Priority" />
+                            <ObjectStatus
+                                text="{path: 'appointment>/priority', formatter: '.formatter.priorityText'}"
+                                state="{path: 'appointment>/priority', formatter: '.formatter.priorityState'}" />
+                        </f:SimpleForm>
+                    </content>
+                </Panel>
+
+                <Panel headerText="Doctor Information" class="sapUiMediumMarginTop">
+                    <content>
+                        <f:SimpleForm layout="ResponsiveGridLayout" editable="false">
+                            <Label text="Doctor Name" />
+                            <Text text="{appointment>/doctor/fullName}" />
+
+                            <Label text="Specialization" />
+                            <Text text="{appointment>/doctor/specialization}" />
+
+                            <Label text="Consultation Fee" />
+                            <Text text="{appointment>/doctor/consultationFee}" />
+
+                            <Label text="Email" />
+                            <Text text="{appointment>/doctor/email}" />
+
+                            <Label text="Phone" />
+                            <Text text="{appointment>/doctor/phone}" />
+                        </f:SimpleForm>
+                    </content>
+                </Panel>
+
+                <Panel id="treatmentPanel" headerText="Treatment Information" class="sapUiMediumMarginTop" visible="false">
+                    <content>
+                        <f:SimpleForm layout="ResponsiveGridLayout" editable="false">
+                            <Label text="Treatment Date" />
+                            <Text text="{appointment>/treatment/treatmentDate}" />
+
+                            <Label text="Diagnosis" />
+                            <Text text="{appointment>/treatment/diagnosis}" />
+
+                            <Label text="Severity" />
+                            <Text text="{appointment>/treatment/severityLevel}" />
+
+                            <Label text="Doctor Notes" />
+                            <Text text="{appointment>/treatment/doctorNotes}" />
+
+                            <Label text="Follow Up Required" />
+                            <Text text="{= %{appointment>/treatment/followUpRequired} ? 'Yes' : 'No' }" />
+
+                            <Label text="Follow Up Date" />
+                            <Text text="{appointment>/treatment/followUpDate}" />
+                        </f:SimpleForm>
+                    </content>
+                </Panel>
+
+                <Panel id="medicinesPanel" headerText="Medicines" class="sapUiMediumMarginTop" visible="false">
+                    <content>
+                        <Table items="{appointment>/treatment/medicines}">
+                            <columns>
+                                <Column><Text text="Medicine" /></Column>
+                                <Column><Text text="Dosage" /></Column>
+                                <Column><Text text="Quantity" /></Column>
+                                <Column><Text text="Duration" /></Column>
+                                <Column><Text text="Antibiotic" /></Column>
+                            </columns>
+                            <items>
+                                <ColumnListItem>
+                                    <cells>
+                                        <Text text="{appointment>medicineName}" />
+                                        <Text text="{appointment>dosage}" />
+                                        <Text text="{appointment>quantity}" />
+                                        <Text text="{appointment>durationDays}" />
+                                        <Text text="{= %{appointment>isAntibiotic} ? 'Yes' : 'No' }" />
+                                    </cells>
+                                </ColumnListItem>
+                            </items>
+                        </Table>
+                    </content>
+                </Panel>
+
+                <MessageStrip id="noTreatmentStrip" text="No treatment available for this appointment." type="Information" showIcon="true" visible="false" class="sapUiMediumMarginTop" />
+            </VBox>
+        </content>
+        <beginButton>
+            <Button text="Close" press=".onCloseAppointmentDialog" />
+        </beginButton>
+    </Dialog>
+</core:FragmentDefinition>

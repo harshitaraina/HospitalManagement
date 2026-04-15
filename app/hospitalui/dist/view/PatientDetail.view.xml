@@ -1,0 +1,147 @@
+<mvc:View
+    controllerName="hospitalui.controller.PatientDetail"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+
+    <Page id="patientDetailPage" title="Patient Details" showNavButton="true" navButtonPress=".onNavBack">
+        <content>
+            <HBox
+                alignItems="Center"
+                justifyContent="SpaceBetween"
+                class="dashboardHeader sapUiSmallMarginBottom">
+
+                <HBox alignItems="Center">
+                    <Image
+                        src="images/hospital.png"
+                        width="150px"
+                        height="150px"
+                        class="sapUiSmallMarginEnd" />
+
+                    <VBox>
+                        <Title text="HR Multispeciality Hospital" level="H1" class="hospitalTitle" />
+                        <Text text="• 24x7 Emergency Care" class="boldText" />
+                        <Text text="L&amp;T Business Park, Sector 27D, Mathura Road" class="sapUiTinyMarginTop" />
+                        <Text text="Faridabad, Haryana" />
+                        <Text text="121003" />
+                    </VBox>
+                </HBox>
+
+                <VBox alignItems="End">
+                    <Text text="Contact: +91 9876543210" />
+                    <Text text="Email: info@citycare.com" />
+                </VBox>
+            </HBox>
+            <VBox class="sapUiSmallMargin">
+
+                <HBox justifyContent="SpaceBetween" alignItems="Start" class="sapUiMediumMarginTop sapUiMediumMarginBottom patientHeaderBox">
+
+                    <VBox>
+                        <Title text="{patient>/fullName}" level="H1" class="patientname" />
+                        <Text text="Blood Group: {patient>/bloodGroup}" class="bloodGroupText " />
+
+                        <VBox class="sapUiSmallMarginTop">
+                            <Text text="{path: 'patient>/gender', formatter: '.formatter.genderText'}" />
+                            <Text text="Age: {patient>/age}" />
+                            <Text text="Phone: {patient>/phone}" />
+                            <Text text="Email: {patient>/email}" />
+                            <Text text="Emergency: {patient>/emergencyContact}" />
+                        </VBox>
+                    </VBox>
+
+                    <VBox alignItems="Center">
+                        <Image
+                            src="{= %{patient>/photoFileName} ? 'images/' + %{patient>/photoFileName} : 'images/default.png' }"
+                            width="180px"
+                            height="180px"
+                            decorative="false"
+                            />
+                        <!-- <ObjectStatus
+                            text="{= %{patient>/isInsured} ? 'Yes' : 'No' }"
+                            state="{= %{patient>/isInsured} ? 'Success' : 'Warning' }" /> -->
+                    </VBox>
+                </HBox>
+
+                <HBox wrap="Wrap" class="sapUiTinyMarginTop sapUiMediumMarginBottom">
+                    <GenericTile header="Total Appointments" class="sapUiTinyMarginEnd sapUiTinyMarginBottom">
+                        <tileContent><TileContent><content><NumericContent value="{detail>/summary/totalAppointments}" /></content></TileContent></tileContent>
+                    </GenericTile>
+
+                    <GenericTile header="Completed" class="sapUiTinyMarginEnd sapUiTinyMarginBottom">
+                        <tileContent><TileContent><content><NumericContent value="{detail>/summary/completedAppointments}" /></content></TileContent></tileContent>
+                    </GenericTile>
+
+                    <GenericTile header="Booked" class="sapUiTinyMarginBottom">
+                        <tileContent><TileContent><content><NumericContent value="{detail>/summary/bookedAppointments}" /></content></TileContent></tileContent>
+                    </GenericTile>
+                </HBox>
+
+                <Panel headerText="Personal Information" class="sapUiTinyMarginTop">
+                    <content>
+                        <f:SimpleForm layout="ResponsiveGridLayout" editable="false">
+                            <Label text="Full Name" />
+                            <Text text="{patient>/fullName}" />
+
+                            <Label text="Age" />
+                            <Text text="{patient>/age}" />
+
+                            <Label text="Gender" />
+                            <Text text="{path: 'patient>/gender', formatter: '.formatter.genderText'}" />
+
+                            <Label text="Blood Group" />
+                            <Text text="{patient>/bloodGroup}" />
+
+                            <Label text="Phone" />
+                            <Text text="{patient>/phone}" />
+
+                            <Label text="Email" />
+                            <Text text="{patient>/email}" />
+
+                            <Label text="Address" />
+                            <Text text="{patient>/address}" />
+
+                            <Label text="Emergency Contact" />
+                            <Text text="{patient>/emergencyContact}" />
+
+                            <Label text="Insured" />
+                            <Text text="{= %{patient>/isInsured} ? 'Yes' : 'No' }" />
+                        </f:SimpleForm>
+                    </content>
+                </Panel>
+
+                <Panel headerText="Appointments" class="sapUiMediumMarginTop">
+                    <content>
+                        <Table id="patientAppointmentsTable" items="{path: 'patient>/appointments'}">
+                            <columns>
+                                <Column><Text text="Date &amp; Time" /></Column>
+                                <Column><Text text="Visit Reason" /></Column>
+                                <Column><Text text="Doctor" /></Column>
+                                <Column><Text text="Status" /></Column>
+                                <Column><Text text="Priority" /></Column>
+                            </columns>
+
+                            <items>
+                                <ColumnListItem type="Navigation" press=".onAppointmentPress">
+                                    <cells>
+                                        <Text text="{path: 'patient>appointmentDateTime', formatter: '.formatter.formatDateTime'}" />
+                                        <Text text="{patient>visitReason}" />
+                                        <Text text="{patient>doctor/fullName}" />
+                                        <ObjectStatus
+                                            text="{path: 'patient>status', formatter: '.formatter.appointmentStatusText'}"
+                                            state="{path: 'patient>status', formatter: '.formatter.appointmentStatusState'}" />
+                                        <ObjectStatus
+                                            text="{path: 'patient>priority', formatter: '.formatter.priorityText'}"
+                                            state="{path: 'patient>priority', formatter: '.formatter.priorityState'}" />
+                                    </cells>
+                                </ColumnListItem>
+                            </items>
+                        </Table>
+                    </content>
+                </Panel>
+
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

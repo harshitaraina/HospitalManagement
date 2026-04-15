@@ -1,0 +1,5 @@
+ID,fullName,specialization,experienceYears,consultationFee,isAvailable,email,phone
+aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaa1,Dr. Sanjay Mehra,General Physician,12,800.00,true,sanjay.mehra@hospital.com,9811111111
+aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaa2,Dr. Neha Kapoor,Cardiologist,15,1500.00,true,neha.kapoor@hospital.com,9822222222
+aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaa3,Dr. Rohit Sharma,Orthopedic,10,1200.00,false,rohit.sharma@hospital.com,9833333333
+aaaaaaa4-aaaa-aaaa-aaaa-aaaaaaaaaaa4,Dr. Priya Nair,Dermatologist,8,1000.00,true,priya.nair@hospital.com,9844444444

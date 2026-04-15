@@ -1,0 +1,363 @@
+<mvc:View
+    controllerName="hospitalui.controller.main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+
+    <Page id="page" title="CAPM Project">
+        <content>
+
+            <HBox
+                alignItems="Center"
+                justifyContent="SpaceBetween"
+                class="dashboardHeader sapUiSmallMarginBottom">
+
+                <HBox alignItems="Center">
+                    <Image
+                        src="images/hospital.png"
+                        width="150px"
+                        height="150px"
+                        class="sapUiSmallMarginEnd" />
+
+                    <VBox>
+                        <Title text="HR Multispeciality Hospital" level="H1" class="hospitalTitle" />
+                        <Text text="• 24x7 Emergency Care" class="boldText" />
+                        <Text text="L&amp;T Business Park, Sector 27D, Mathura Road" class="sapUiTinyMarginTop" />
+                        <Text text="Faridabad, Haryana" />
+                        <Text text="121003" />
+                    </VBox>
+                </HBox>
+
+                <VBox alignItems="End">
+                    <Text text="Contact: +91 9876543210" />
+                    <Text text="Email: info@citycare.com" />
+                </VBox>
+            </HBox>
+            
+            <VBox class="sapUiSmallMargin">
+
+                <Title 
+                    text="DASHBOARD" 
+                    level="H1" 
+                    textAlign="Center"
+                    class="dashboard patientHeaderBox sapUiSmallMarginBottom" />
+
+                <HBox wrap="Wrap" class="sapUiTinyMarginTop sapUiMediumMarginBottom">
+                    <GenericTile header="Total Patients" class="tileShadow sapUiTinyMarginEnd sapUiTinyMarginBottom">
+                        <tileContent>
+                            <TileContent>
+                                <content>
+                                    <NumericContent value="{view>/dashboard/totalPatients}" />
+                                </content>
+                            </TileContent>
+                        </tileContent>
+                    </GenericTile>
+
+                    <GenericTile header="Available Doctors" class="tileShadow sapUiTinyMarginEnd sapUiTinyMarginBottom">
+                        <tileContent>
+                            <TileContent>
+                                <content>
+                                    <NumericContent value="{view>/dashboard/availableDoctors}" />
+                                </content>
+                            </TileContent>
+                        </tileContent>
+                    </GenericTile>
+
+                    <GenericTile header="Appointments" class="tileShadow sapUiTinyMarginEnd sapUiTinyMarginBottom">
+                        <tileContent>
+                            <TileContent>
+                                <content>
+                                    <NumericContent value="{view>/dashboard/totalAppointments}" />
+                                </content>
+                            </TileContent>
+                        </tileContent>
+                    </GenericTile>
+
+                    <GenericTile header="Available Rooms" class="tileShadow sapUiTinyMarginBottom">
+                        <tileContent>
+                            <TileContent>
+                                <content>
+                                    <NumericContent value="{view>/dashboard/availableRooms}" />
+                                </content>
+                            </TileContent>
+                        </tileContent>
+                    </GenericTile>
+                </HBox>
+
+                <IconTabBar
+                    id="iconTabBar"
+                    class="sapUiResponsiveContentPadding"
+                    expandable="false">
+
+                    <items>
+
+                        <IconTabFilter key="patients" text="Patients" icon="sap-icon://customer">
+                            <VBox class="sapUiSmallMarginTop">
+
+                                <OverflowToolbar>
+                                    <Title text="Patients List" level="H3" />
+                                    <ToolbarSpacer />
+                                    <Button
+                                        text="Create Patient"
+                                        type="Emphasized"
+                                        press=".onCreatePatientPress" />
+                                    <Button
+                                        text="Update Patient"
+                                        press=".onUpdatePatientPress"
+                                        enabled="{view>/patientActionsEnabled}" />
+                                    <Button
+                                        text="Delete Patient"
+                                        type="Negative"
+                                        press=".onDeletePatientPress"
+                                        enabled="{view>/patientActionsEnabled}" />
+                                </OverflowToolbar>
+
+                                <SearchField
+                                    id="patientSearchField"
+                                    width="100%"
+                                    placeholder="Search Patients"
+                                    liveChange=".onPatientSearch"
+                                    class="sapUiSmallMarginTop sapUiSmallMarginBottom" />
+
+                                <Table
+                                    id="patientsTable"
+                                    class="sapUiSmallMarginTop"
+                                    items="{
+                                        path: '/Patients'
+                                    }"
+                                    mode="SingleSelectLeft"
+                                    selectionChange=".onPatientSelectionChange">
+
+                                    <columns>
+                                        <Column><Text text="Name"/></Column>
+                                        <Column><Text text="Age"/></Column>
+                                        <Column><Text text="Gender"/></Column>
+                                        <Column><Text text="Blood Group"/></Column>
+                                        <Column><Text text="Phone"/></Column>
+                                        <Column><Text text="Insured"/></Column>
+                                    </columns>
+
+                                    <items>
+                                        <ColumnListItem
+                                            type="Navigation"
+                                            press=".onPatientPress">
+                                            <cells>
+                                                <Text text="{fullName}"/>
+                                                <Text text="{age}"/>
+                                                <Text text="{gender}"/>
+                                                <Text text="{bloodGroup}"/>
+                                                <Text text="{phone}"/>
+                                                <Text text="{= %{isInsured} ? 'Yes' : 'No' }"/>
+                                            </cells>
+                                        </ColumnListItem>
+                                    </items>
+                                </Table>
+                            </VBox>
+                        </IconTabFilter>
+
+                        <IconTabFilter key="doctors" text="Doctors" icon="sap-icon://doctor">
+                            <VBox class="sapUiSmallMarginTop">
+
+                                <OverflowToolbar>
+                                    <Title text="Doctors List" level="H3" />
+                                    <ToolbarSpacer />
+                                    <Button
+                                        text="BOOK APPOINTMENT"
+                                        type="Emphasized"
+                                        press=".onOpenDoctorsView" />
+                                </OverflowToolbar>
+
+                                <SearchField
+                                    id="mainDoctorSearchField"
+                                    width="100%"
+                                    placeholder="Search Doctors"
+                                    liveChange=".onDoctorSearch"
+                                    class="sapUiSmallMarginTop sapUiSmallMarginBottom" />
+
+                                <Table
+                                    id="mainDoctorsTable"
+                                    items="{
+                                        path: '/Doctors'
+                                    }"
+                                    mode="None">
+
+                                    <columns>
+                                        <Column><Text text="Doctor Name"/></Column>
+                                        <Column><Text text="Specialization"/></Column>
+                                        <Column><Text text="Experience"/></Column>
+                                        <Column><Text text="Availability"/></Column>
+                                    </columns>
+
+                                    <items>
+                                        <ColumnListItem
+                                            type="Navigation"
+                                            press=".onDoctorPress">
+                                            <cells>
+                                                <Text text="{fullName}" />
+                                                <Text text="{specialization}" />
+                                                <Text text="{experienceYears} Years" />
+                                                <ObjectStatus
+                                                    text="{= %{isAvailable} ? 'Available' : 'Not Available' }"
+                                                    state="{= %{isAvailable} ? 'Success' : 'Error' }" />
+                                            </cells>
+                                        </ColumnListItem>
+                                    </items>
+                                </Table>
+
+                            </VBox>
+                        </IconTabFilter>
+
+                        <IconTabFilter key="appointments" text="Appointments" icon="sap-icon://appointment-2">
+                            <VBox class="sapUiSmallMarginTop">
+
+                                <OverflowToolbar>
+                                    <Title text="Appointments List" level="H3" />
+                                    <ToolbarSpacer />
+                                    <Button text="Clear Filters" press=".onClearAppointmentFilters" />
+                                </OverflowToolbar>
+
+                                <HBox wrap="Wrap" class="sapUiSmallMarginTop sapUiSmallMarginBottom">
+                                    <VBox class="sapUiSmallMarginEnd sapUiSmallMarginBottom">
+                                        <Label text="From Date" />
+                                        <DatePicker
+                                            id="appointmentFromDate"
+                                            width="12rem"
+                                            valueFormat="yyyy-MM-dd"
+                                            displayFormat="dd/MM/yyyy"
+                                            change=".onAppointmentFilterChange" />
+                                    </VBox>
+
+                                    <VBox class="sapUiSmallMarginEnd sapUiSmallMarginBottom">
+                                        <Label text="To Date" />
+                                        <DatePicker
+                                            id="appointmentToDate"
+                                            width="12rem"
+                                            valueFormat="yyyy-MM-dd"
+                                            displayFormat="dd/MM/yyyy"
+                                            change=".onAppointmentFilterChange" />
+                                    </VBox>
+
+                                    <VBox class="sapUiSmallMarginEnd sapUiSmallMarginBottom">
+                                        <Label text="Status" />
+                                        <Select
+                                            id="appointmentStatusFilter"
+                                            width="12rem"
+                                            change=".onAppointmentFilterChange">
+                                            <items>
+                                                <core:Item key="" text="All" />
+                                                <core:Item key="B" text="Booked" />
+                                                <core:Item key="C" text="Completed" />
+                                                <core:Item key="X" text="Cancelled" />
+                                            </items>
+                                        </Select>
+                                    </VBox>
+
+                                    <VBox class="sapUiSmallMarginBottom">
+                                        <Label text="Search" />
+                                        <SearchField
+                                            id="appointmentSearchField"
+                                            width="18rem"
+                                            placeholder="Search by reason / patient / doctor"
+                                            liveChange=".onAppointmentFilterChange" />
+                                    </VBox>
+                                </HBox>
+
+                                <Table
+                                    id="appointmentsTable"
+                                    items="{appointments>/filteredAppointments}"
+                                    mode="None">
+
+                                    <columns>
+                                        <Column><Text text="Date &amp; Time" /></Column>
+                                        <Column><Text text="Visit Reason" /></Column>
+                                        <Column><Text text="Patient Name" /></Column>
+                                        <Column><Text text="Doctor Name" /></Column>
+                                        <Column><Text text="Status" /></Column>
+                                        <Column><Text text="Priority" /></Column>
+                                    </columns>
+
+                                    <items>
+                                        <ColumnListItem
+                                            type="Navigation"
+                                            press=".onAppointmentPress">
+                                            <cells>
+                                                <Text text="{path: 'appointments>appointmentDateTime', formatter: '.formatter.formatDateTime'}" />
+                                                <Text text="{appointments>visitReason}" />
+                                                <Text text="{appointments>patientName}" />
+                                                <Text text="{appointments>doctorName}" />
+                                                <ObjectStatus
+                                                    text="{path: 'appointments>status', formatter: '.formatter.appointmentStatusText'}"
+                                                    state="{path: 'appointments>status', formatter: '.formatter.appointmentStatusState'}" />
+                                                <ObjectStatus
+                                                    text="{path: 'appointments>priority', formatter: '.formatter.priorityText'}"
+                                                    state="{path: 'appointments>priority', formatter: '.formatter.priorityState'}" />
+                                            </cells>
+                                        </ColumnListItem>
+                                    </items>
+                                </Table>
+
+                            </VBox>
+                        </IconTabFilter>
+
+                        <IconTabFilter key="rooms" text="Rooms" icon="sap-icon://home">
+                            <VBox class="sapUiSmallMarginTop">
+
+                                <OverflowToolbar>
+                                    <Title text="Rooms List" level="H3" />
+                                    <ToolbarSpacer />
+                                    <Button
+                                        text="BOOK ROOM"
+                                        type="Emphasized"
+                                        press=".onOpenRoomsView" />
+                                </OverflowToolbar>
+
+                                <SearchField
+                                    id="mainRoomSearchField"
+                                    width="100%"
+                                    placeholder="Search Rooms"
+                                    liveChange=".onRoomSearch"
+                                    class="sapUiSmallMarginTop sapUiSmallMarginBottom" />
+
+                                <Table
+                                    id="mainRoomsTable"
+                                    items="{
+                                        path: '/Rooms'
+                                    }"
+                                    mode="None">
+
+                                    <columns>
+                                        <Column><Text text="Room Number"/></Column>
+                                        <Column><Text text="Room Type"/></Column>
+                                        <Column><Text text="Floor"/></Column>
+                                        <Column><Text text="Ward"/></Column>
+                                        <Column><Text text="Availability"/></Column>
+                                    </columns>
+
+                                    <items>
+                                        <ColumnListItem
+                                            type="Navigation"
+                                            press=".onRoomPress">
+                                            <cells>
+                                                <Text text="{roomNumber}" />
+                                                <Text text="{path: 'roomType', formatter: '.formatter.roomTypeText'}" />
+                                                <Text text="{floorNumber}" />
+                                                <Text text="{wardName}" />
+                                                <ObjectStatus
+                                                    text="{= %{isAvailable} ? 'Available' : 'Not Available' }"
+                                                    state="{= %{isAvailable} ? 'Success' : 'Error' }" />
+                                            </cells>
+                                        </ColumnListItem>
+                                    </items>
+                                </Table>
+
+                            </VBox>
+                        </IconTabFilter>
+
+                    </items>
+                </IconTabBar>
+
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

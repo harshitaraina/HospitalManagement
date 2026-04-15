@@ -1,0 +1,35 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form">
+    <Dialog title="Doctor Details" contentWidth="500px" draggable="true" resizable="true">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <f:SimpleForm layout="ResponsiveGridLayout" editable="false">
+                    <Label text="Doctor Name" />
+                    <Text text="{fullName}" />
+
+                    <Label text="Specialization" />
+                    <Text text="{specialization}" />
+
+                    <Label text="Experience" />
+                    <Text text="{experienceYears} Years" />
+
+                    <Label text="Consultation Fee" />
+                    <Text text="{consultationFee}" />
+
+                    <Label text="Phone" />
+                    <Text text="{phone}" />
+
+                    <Label text="Email" />
+                    <Text text="{email}" />
+
+                    <Label text="Availability" />
+                    <ObjectStatus
+                        text="{= %{isAvailable} ? 'Available' : 'Not Available' }"
+                        state="{= %{isAvailable} ? 'Success' : 'Error' }" />
+                </f:SimpleForm>
+            </VBox>
+        </content>
+        <beginButton>
+            <Button text="Close" press=".onCloseDoctorDetailDialog" />
+        </beginButton>
+    </Dialog>
+</core:FragmentDefinition>

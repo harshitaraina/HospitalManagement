@@ -1,0 +1,5 @@
+ID,roomNumber,roomType,floorNumber,dailyCharge,isAvailable,wardName
+room1010-0000-0000-0000-000000000101,101,G,1,2000.00,true,General Ward
+room1020-0000-0000-0000-000000000102,102,P,1,3000.00,false,Private Wing
+room2010-0000-0000-0000-000000000201,201,I,2,5000.00,false,ICU
+room2020-0000-0000-0000-000000000202,202,P,2,4000.00,true,Private Wing

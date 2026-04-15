@@ -1,0 +1,4 @@
+ID,treatmentDate,diagnosis,severityLevel,doctorNotes,followUpRequired,followUpDate,appointment_ID
+trt11111-1111-1111-1111-111111111111,2026-03-20,"Viral Fever",Moderate,"Prescribed medicines and advised rest for 5 days",true,2026-03-25,app11111-1111-1111-1111-111111111111
+trt33333-3333-3333-3333-333333333333,2026-03-19,"Early Arthritis",Mild,"Pain management and physiotherapy suggested",true,2026-03-29,app33333-3333-3333-3333-333333333333
+trt66666-6666-6666-6666-666666666666,2026-03-20,"Gastric Infection",Moderate,"Hydration and medicine prescribed",false,,app66666-6666-6666-6666-666666666666

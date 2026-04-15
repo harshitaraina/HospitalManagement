@@ -1,0 +1,90 @@
+<mvc:View
+    controllerName="hospitalui.controller.Rooms"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+
+    <Page title="Rooms" showNavButton="true" navButtonPress=".onNavBack">
+        <content>
+        <HBox
+                alignItems="Center"
+                justifyContent="SpaceBetween"
+                class="dashboardHeader sapUiSmallMarginBottom">
+
+                <HBox alignItems="Center">
+                    <Image
+                        src="images/hospital.png"
+                        width="150px"
+                        height="150px"
+                        class="sapUiSmallMarginEnd" />
+
+                    <VBox>
+                        <Title text="HR Multispeciality Hospital" level="H1" class="hospitalTitle" />
+                        <Text text="• 24x7 Emergency Care" class="boldText" />
+                        <Text text="L&amp;T Business Park, Sector 27D, Mathura Road" class="sapUiTinyMarginTop" />
+                        <Text text="Faridabad, Haryana" />
+                        <Text text="121003" />
+                    </VBox>
+                </HBox>
+
+                <VBox alignItems="End">
+                    <Text text="Contact: +91 9876543210" />
+                    <Text text="Email: info@citycare.com" />
+                </VBox>
+            </HBox>
+            <VBox class="sapUiSmallMargin">
+
+                <OverflowToolbar>
+                    <Title text="Rooms Directory" level="H2" />
+                    <ToolbarSpacer />
+                    <Button text="BOOK ROOM" type="Emphasized" press=".onOpenBookRoomDialog" />
+                </OverflowToolbar>
+
+               
+                <SearchField
+                    id="roomSearchField"
+                    width="100%"
+                    placeholder="Search by room number, ward or type"
+                    liveChange=".onRoomSearch"
+                    class="sapUiSmallMarginTop sapUiSmallMarginBottom" />
+
+                <FlexBox id="roomCardsBox" wrap="Wrap" renderType="Div" items="{path: '/Rooms'}">
+                    <items>
+                        <VBox class="doctorCard sapUiSmallMarginEnd sapUiSmallMarginBottom">
+                            <items>
+                                <ObjectIdentifier title="{roomNumber}" text="{wardName}" />
+
+                                <HBox class="sapUiTinyMarginTop" justifyContent="SpaceBetween">
+                                    <Text text="Room Type" />
+                                    <Text text="{path: 'roomType', formatter: '.formatter.roomTypeText'}" />
+                                </HBox>
+
+                                <HBox class="sapUiTinyMarginTop" justifyContent="SpaceBetween">
+                                    <Text text="Floor" />
+                                    <Text text="{floorNumber}" />
+                                </HBox>
+
+                                <HBox class="sapUiTinyMarginTop" justifyContent="SpaceBetween">
+                                    <Text text="Daily Charge" />
+                                    <Text text="{dailyCharge}" />
+                                </HBox>
+
+                                <HBox class="sapUiSmallMarginTop" justifyContent="SpaceBetween" alignItems="Center">
+                                    <ObjectStatus
+                                        text="{= %{isAvailable} ? 'Available' : 'Not Available' }"
+                                        state="{= %{isAvailable} ? 'Success' : 'Error' }" />
+                                </HBox>
+
+                                <HBox class="sapUiSmallMarginTop" justifyContent="End">
+                                    <Button text="Show History" press=".onShowRoomHistory" />
+                                </HBox>
+                            </items>
+                        </VBox>
+                    </items>
+                </FlexBox>
+
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

@@ -1,0 +1,151 @@
+{
+  "_version": "1.83.0",
+  "sap.app": {
+    "id": "hospitalui",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "dataSources": {
+      "mainService": {
+        "uri": "/odata/v4/hospital/",
+        "type": "OData",
+        "settings": {
+          "odataVersion": "4.0"
+        }
+      }
+    },
+    "crossNavigation": {
+      "inbounds": {
+        "ZHRHOSPITAL-Manage": {
+          "semanticObject": "ZHRHOSPITAL",
+          "action": "Manage",
+          "title": "{{appTitle}}",
+          "signature": {
+            "parameters": {},
+            "additionalParameters": "allowed"
+          }
+        }
+      }
+    }
+  },
+  
+  "sap.cloud": {
+    "public": true,
+    "service": "hospitalui"
+  },
+
+  "sap.ui": {
+    "technology": "UI5",
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": false,
+    "dependencies": {
+      "minUI5Version": "1.146.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {},
+        "sap.ui.layout": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "hospitalui.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "operationMode": "Server",
+          "autoExpandSelect": true,
+          "earlyRequests": true
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "type": "View",
+        "viewType": "XML",
+        "path": "hospitalui.view",
+        "controlId": "app",
+        "controlAggregation": "pages",
+        "transition": "slide",
+        "async": true
+      },
+      "routes": [
+        {
+          "name": "Routemain",
+          "pattern": "",
+          "target": "Targetmain"
+        },
+        {
+          "name": "RoutePatientDetail",
+          "pattern": "patient/{patientId}",
+          "target": "TargetPatientDetail"
+        },
+        {
+        "name": "RouteDoctors",
+        "pattern": "doctors",
+        "target": "TargetDoctors"
+      },
+      {
+      "name": "RouteRooms",
+      "pattern": "rooms",
+      "target": "TargetRooms"
+    }
+      ],
+      "targets": {
+        "Targetmain": {
+          "type": "View",
+          "id": "main",
+          "name": "main"
+        },
+        "TargetPatientDetail": {
+          "type": "View",
+          "id": "PatientDetail",
+          "name": "PatientDetail"
+        },
+        "TargetDoctors": {
+          "type": "View",
+          "id": "Doctors",
+          "name": "Doctors"
+        },
+        "TargetRooms": {
+          "type": "View",
+          "id": "Rooms",
+          "name": "Rooms"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "hospitalui.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

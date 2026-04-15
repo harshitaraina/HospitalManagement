@@ -1,0 +1,41 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form">
+    <Dialog title="Book Room" contentWidth="550px" draggable="true" resizable="true">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <f:SimpleForm layout="ResponsiveGridLayout" editable="true">
+                    <Label text="Patient" />
+                    <Select selectedKey="{roomBooking>/patientId}" forceSelection="false" items="{path: '/Patients'}">
+                        <core:Item key="" text="Select Patient" />
+                        <core:Item key="{ID}" text="{fullName}" />
+                    </Select>
+
+                    <Label text="Admit Date" />
+                    <DatePicker value="{roomBooking>/admitDate}" valueFormat="yyyy-MM-dd" displayFormat="dd/MM/yyyy" />
+
+                    <Label text="Discharge Date" />
+                    <DatePicker value="{roomBooking>/dischargeDate}" valueFormat="yyyy-MM-dd" displayFormat="dd/MM/yyyy" />
+
+                    <Label text="Admission Reason" />
+                    <Input value="{roomBooking>/admissionReason}" />
+
+                    <Label text="Advance Amount" />
+                    <Input value="{roomBooking>/advanceAmount}" type="Number" />
+
+                    <Label text="" />
+                    <Button text="Check Available Rooms" press=".onCheckAvailableRooms" />
+
+                    <Label text="Available Room" />
+                    <Select selectedKey="{roomBooking>/selectedRoomId}" forceSelection="false" items="{roomBooking>/availableRooms}">
+                        <core:Item key="{roomBooking>ID}" text="{= ${roomBooking>roomNumber} + ' - ' + ${roomBooking>wardName} }" />
+                    </Select>
+                </f:SimpleForm>
+            </VBox>
+        </content>
+        <beginButton>
+            <Button text="Book Room" type="Emphasized" press=".onConfirmRoomBooking" />
+        </beginButton>
+        <endButton>
+            <Button text="Cancel" press=".onCloseBookRoomDialog" />
+        </endButton>
+    </Dialog>
+</core:FragmentDefinition>

@@ -1,0 +1,105 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form">
+    <Dialog title="Appointment Details" contentWidth="700px" contentHeight="500px" draggable="true" resizable="true">
+        <content>
+            <VBox class="sapUiSmallMargin">
+
+                <Panel headerText="Appointment Information">
+                    <content>
+                        <f:SimpleForm layout="ResponsiveGridLayout" editable="false">
+                            <Label text="Date &amp; Time" />
+                            <Text text="{path: 'appointmentMain>/appointmentDateTime', formatter: '.formatter.formatDateTime'}" />
+                            <Label text="Visit Reason" />
+                            <Text text="{appointmentMain>/visitReason}" />
+                            <Label text="Symptoms" />
+                            <Text text="{appointmentMain>/symptoms}" />
+                            <Label text="Status" />
+                            <ObjectStatus
+                                text="{path: 'appointmentMain>/status', formatter: '.formatter.appointmentStatusText'}"
+                                state="{path: 'appointmentMain>/status', formatter: '.formatter.appointmentStatusState'}" />
+                            <Label text="Priority" />
+                            <ObjectStatus
+                                text="{path: 'appointmentMain>/priority', formatter: '.formatter.priorityText'}"
+                                state="{path: 'appointmentMain>/priority', formatter: '.formatter.priorityState'}" />
+                        </f:SimpleForm>
+                    </content>
+                </Panel>
+
+                <Panel headerText="Patient Information" class="sapUiMediumMarginTop">
+                    <content>
+                        <f:SimpleForm layout="ResponsiveGridLayout" editable="false">
+                            <Label text="Patient Name" />
+                            <Text text="{appointmentMain>/patient/fullName}" />
+                            <Label text="Age" />
+                            <Text text="{appointmentMain>/patient/age}" />
+                            <Label text="Gender" />
+                            <Text text="{path: 'appointmentMain>/patient/gender', formatter: '.formatter.genderText'}" />
+                            <Label text="Blood Group" />
+                            <Text text="{appointmentMain>/patient/bloodGroup}" />
+                            <Label text="Phone" />
+                            <Text text="{appointmentMain>/patient/phone}" />
+                        </f:SimpleForm>
+                    </content>
+                </Panel>
+
+                <Panel headerText="Doctor Information" class="sapUiMediumMarginTop">
+                    <content>
+                        <f:SimpleForm layout="ResponsiveGridLayout" editable="false">
+                            <Label text="Doctor Name" />
+                            <Text text="{appointmentMain>/doctor/fullName}" />
+                            <Label text="Specialization" />
+                            <Text text="{appointmentMain>/doctor/specialization}" />
+                            <Label text="Consultation Fee" />
+                            <Text text="{appointmentMain>/doctor/consultationFee}" />
+                            <Label text="Phone" />
+                            <Text text="{appointmentMain>/doctor/phone}" />
+                        </f:SimpleForm>
+                    </content>
+                </Panel>
+
+                <Panel id="mainAppointmentTreatmentPanel" headerText="Treatment Information" class="sapUiMediumMarginTop" visible="false">
+                    <content>
+                        <f:SimpleForm layout="ResponsiveGridLayout" editable="false">
+                            <Label text="Treatment Date" />
+                            <Text text="{appointmentMain>/treatment/treatmentDate}" />
+                            <Label text="Diagnosis" />
+                            <Text text="{appointmentMain>/treatment/diagnosis}" />
+                            <Label text="Severity" />
+                            <Text text="{appointmentMain>/treatment/severityLevel}" />
+                            <Label text="Doctor Notes" />
+                            <Text text="{appointmentMain>/treatment/doctorNotes}" />
+                        </f:SimpleForm>
+                    </content>
+                </Panel>
+
+                <Panel id="mainAppointmentMedicinesPanel" headerText="Medicines" class="sapUiMediumMarginTop" visible="false">
+                    <content>
+                        <Table items="{appointmentMain>/treatment/medicines}">
+                            <columns>
+                                <Column><Text text="Medicine" /></Column>
+                                <Column><Text text="Dosage" /></Column>
+                                <Column><Text text="Quantity" /></Column>
+                                <Column><Text text="Duration" /></Column>
+                            </columns>
+                            <items>
+                                <ColumnListItem>
+                                    <cells>
+                                        <Text text="{appointmentMain>medicineName}" />
+                                        <Text text="{appointmentMain>dosage}" />
+                                        <Text text="{appointmentMain>quantity}" />
+                                        <Text text="{appointmentMain>durationDays}" />
+                                    </cells>
+                                </ColumnListItem>
+                            </items>
+                        </Table>
+                    </content>
+                </Panel>
+
+                <MessageStrip id="mainAppointmentNoTreatmentStrip" text="No treatment available for this appointment." type="Information" showIcon="true" visible="false" class="sapUiMediumMarginTop" />
+
+            </VBox>
+        </content>
+        <beginButton>
+            <Button text="Close" press=".onCloseAppointmentMainDialog" />
+        </beginButton>
+    </Dialog>
+</core:FragmentDefinition>

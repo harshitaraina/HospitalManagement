@@ -1,0 +1,63 @@
+{
+  "name": "HospitalManagement",
+  "version": "1.0.0",
+  "description": "CAPM Assignment",
+  "dependencies": {
+    "@cap-js-community/odata-v2-adapter": "^1.15.10",
+    "@cap-js/hana": "^2",
+    "@sap-cloud-sdk/connectivity": "^4",
+    "@sap-cloud-sdk/http-client": "^4.5.1",
+    "@sap-cloud-sdk/resilience": "^4",
+    "@sap-cloud-sdk/util": "^4.5.1",
+    "@sap/cds": "^9",
+    "@sap/low-code-event-handler": "^1.2.5",
+    "@sap/ux-ui5-tooling": "^1.22.0",
+    "@sap/xsenv": ">=3.3.2 <3.3.3",
+    "@sap/xssec": "^4.13.0",
+    "@ui5/cli": "^4.0.51",
+    "express": "^4",
+    "hdb": "^2.27.1",
+    "passport": "^0.7.0"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2",
+    "@sap/cds-dk": "^9",
+    "@sap/dev-cap-tools": "^1.31.0",
+    "cds-plugin-ui5": "^0.13.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "start-local": "npm run generate-entry-point && npm run cds-watch",
+    "generate-entry-point": "dev-cap-tools gen-entrypoint",
+    "cds-watch": "cds watch --open",
+    "undeploy": "cf undeploy HospitalManagement --delete-services --delete-service-keys --delete-service-brokers",
+    "deploy": "mbt build && cf deploy mta_archives/HospitalManagement_1.0.0.mtar",
+    "watch-hospitalui": "cds watch --open hospitalui/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "private": true,
+  "cds": {
+    "requires": {
+      "[production]": {
+        "db": "hana",
+        "auth": "xsuaa"
+      },
+      "auth": {
+        "[development]": {
+          "kind": "dummy"
+        },
+        "[production]": {
+          "kind": "xsuaa"
+        }
+      },
+      "Northwind_metadata": {
+        "kind": "odata-v2",
+        "model": "srv/external/Northwind_metadata"
+      }
+    }
+  },
+  "lcap": true,
+  "workspaces": [
+    "app/*"
+  ]
+}
+ 
