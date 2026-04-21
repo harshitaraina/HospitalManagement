@@ -101,16 +101,19 @@
                                     <Button
                                         text="Create Patient"
                                         type="Emphasized"
-                                        press=".onCreatePatientPress" />
+                                        press=".onCreatePatientPress" 
+                                        visible="{view>/isAdmin}" />
                                     <Button
                                         text="Update Patient"
                                         press=".onUpdatePatientPress"
-                                        enabled="{view>/patientActionsEnabled}" />
+                                        enabled="{view>/patientActionsEnabled}"
+                                        visible="{view>/isAdmin}"  />
                                     <Button
                                         text="Delete Patient"
                                         type="Negative"
                                         press=".onDeletePatientPress"
-                                        enabled="{view>/patientActionsEnabled}" />
+                                        enabled="{view>/patientActionsEnabled}"
+                                        visible="{view>/isAdmin}"  />
                                 </OverflowToolbar>
 
                                 <SearchField
@@ -165,7 +168,8 @@
                                     <Button
                                         text="BOOK APPOINTMENT"
                                         type="Emphasized"
-                                        press=".onOpenDoctorsView" />
+                                        press=".onOpenDoctorsView" 
+                                        visible="{view>/isAdmin}"/>
                                 </OverflowToolbar>
 
                                 <SearchField
@@ -309,7 +313,8 @@
                                     <Button
                                         text="BOOK ROOM"
                                         type="Emphasized"
-                                        press=".onOpenRoomsView" />
+                                        press=".onOpenRoomsView" 
+                                        visible="{view>/isAdmin}"/>
                                 </OverflowToolbar>
 
                                 <SearchField
@@ -331,6 +336,7 @@
                                         <Column><Text text="Room Type"/></Column>
                                         <Column><Text text="Floor"/></Column>
                                         <Column><Text text="Ward"/></Column>
+                                        <Column><Text text="Daily Charge"/></Column>
                                         <Column><Text text="Availability"/></Column>
                                     </columns>
 
@@ -343,6 +349,7 @@
                                                 <Text text="{path: 'roomType', formatter: '.formatter.roomTypeText'}" />
                                                 <Text text="{floorNumber}" />
                                                 <Text text="{wardName}" />
+                                                <Text text="{dailyCharge}" />
                                                 <ObjectStatus
                                                     text="{= %{isAvailable} ? 'Available' : 'Not Available' }"
                                                     state="{= %{isAvailable} ? 'Success' : 'Error' }" />

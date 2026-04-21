@@ -2,6 +2,10 @@ using { hr.hospital as db } from '../db/schema';
 
 service HospitalService @(requires: 'authenticated-user') {
 
+    function getUserInfo() returns {
+        isAdmin : Boolean;
+        isUser  : Boolean;
+    };
     entity Patients @(restrict: [
         { grant: 'READ', to: ['ZAdmin', 'ZUser'] },
         { grant: ['CREATE', 'UPDATE', 'DELETE'], to: ['ZAdmin'] }

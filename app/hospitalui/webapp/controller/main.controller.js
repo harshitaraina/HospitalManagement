@@ -18,6 +18,7 @@ sap.ui.define([
                 hospitalImage: sap.ui.require.toUrl("hospitalui/images/hospital.png")
             });
             this.getView().setModel(oImageModel, "imageModel");
+
             const oViewModel = new JSONModel({
                 dashboard: {
                     totalPatients: 0,
@@ -26,7 +27,9 @@ sap.ui.define([
                     availableRooms: 0
                 },
                 selectedDoctorId: "",
-                patientActionsEnabled: false
+                patientActionsEnabled: false,
+                isAdmin: false,
+                isUser: false
             });
 
             const oPatientFormModel = new JSONModel({
@@ -54,10 +57,32 @@ sap.ui.define([
             this.getView().setModel(oViewModel, "view");
             this.getView().setModel(oAppointmentsModel, "appointments");
 
+            this._loadCurrentUserInfo();
+
             const oModel = this.getOwnerComponent().getModel();
             if (oModel) {
                 this._loadDashboardCounts();
                 this._loadAppointmentsData();
+            }
+        },
+
+        async _loadCurrentUserInfo() {
+            const oModel = this.getOwnerComponent().getModel();
+            const oViewModel = this.getView().getModel("view");
+
+            try {
+                const oOperation = oModel.bindContext("/getUserInfo(...)");
+                await oOperation.execute();
+
+                const oContext = oOperation.getBoundContext();
+                const oData = oContext.getObject();
+
+                oViewModel.setProperty("/isAdmin", !!oData.isAdmin);
+                oViewModel.setProperty("/isUser", !!oData.isUser);
+            } catch (oError) {
+                console.error("Failed to load user info:", oError);
+                oViewModel.setProperty("/isAdmin", false);
+                oViewModel.setProperty("/isUser", true);
             }
         },
 
@@ -246,6 +271,7 @@ sap.ui.define([
             const oDialog = await this._getPatientFormDialog();
             oDialog.close();
         },
+
         async _loadDashboardCounts() {
             const oModel = this.getOwnerComponent().getModel();
             const oViewModel = this.getView().getModel("view");
@@ -544,6 +570,7 @@ sap.ui.define([
                 });
             }
         },
+
         onRoomSearch(oEvent) {
             const sValue = oEvent.getParameter("newValue");
             const oTable = this.byId("mainRoomsTable");
