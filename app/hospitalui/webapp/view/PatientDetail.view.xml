@@ -110,7 +110,55 @@
                         </f:SimpleForm>
                     </content>
                 </Panel>
+                <Panel headerText="Admissions History" class="sapUiMediumMarginTop">
+                    <content>
+                        <Table
+                            id="patientAdmissionsTable"
+                            items="{path: 'patient>/admissions'}"
+                            mode="None">
 
+                            <columns>
+                                <Column>
+                                    <Text text="Admit Date" />
+                                </Column>
+                                <Column>
+                                    <Text text="Discharge Date" />
+                                </Column>
+                                <Column>
+                                    <Text text="Room" />
+                                </Column>
+                                <Column>
+                                    <Text text="Reason" />
+                                </Column>
+                                <Column>
+                                    <Text text="Status" />
+                                </Column>
+                                <Column>
+                                    <Text text="Action" />
+                                </Column>
+                            </columns>
+
+                            <items>
+                                <ColumnListItem>
+                                    <cells>
+                                        <Text text="{patient>admitDate}" />
+                                        <Text text="{patient>dischargeDate}" />
+                                        <Text text="{= %{patient>room/roomNumber} ? %{patient>room/roomNumber} + ' - ' + %{patient>room/wardName} : '' }" />
+                                        <Text text="{patient>admissionReason}" />
+                                        <ObjectStatus
+                                            text="{path: 'patient>status', formatter: '.formatter.admissionStatusText'}"
+                                            state="{path: 'patient>status', formatter: '.formatter.admissionStatusState'}" />
+                                        <Button
+                                            text="Discharge"
+                                            type="Emphasized"
+                                            visible="{= %{patient>status} === 'A' }"
+                                            press=".onDischargePatientPress" />
+                                    </cells>
+                                </ColumnListItem>
+                            </items>
+                        </Table>
+                    </content>
+                </Panel>
                 <Panel headerText="Appointments" class="sapUiMediumMarginTop">
                     <content>
                         <Table id="patientAppointmentsTable" items="{path: 'patient>/appointments'}">
