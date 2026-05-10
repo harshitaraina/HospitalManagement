@@ -1,0 +1,1092 @@
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:08.191454] Updated app with guid 3445ac99-ca34-416b-9f6d-3c4c92ed03fc ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:08.278756] Updating process: "web" (STDOUT, API)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:25.995722] Uploading app package for app with guid 3445ac99-ca34-416b-9f6d-3c4c92ed03fc (STDOUT, API)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:26.193689] Updated app with guid 3445ac99-ca34-416b-9f6d-3c4c92ed03fc ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:35.828960] Creating build for app with guid 3445ac99-ca34-416b-9f6d-3c4c92ed03fc (STDOUT, API)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:36.312041] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:36.362403] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:36.362471] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance ad57dbf7-bfce-4cb9-9d52-f45c4cc0b9c3 (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:36.824259] Security group rules were updated (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:36.893190] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance ad57dbf7-bfce-4cb9-9d52-f45c4cc0b9c3 (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.308471] Downloading app package... (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.308471] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.459438] Downloaded build artifacts cache (227B) (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.617991] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.687913] -----> Nodejs Buildpack version 1.8.44 (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.795337] -----> Bootstrapping python (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.795362] -----> Installing python 3.11.14 (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.795367] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/b5e0345ae0ae1932e7d56fffaa49a487/python_3.11.14_linux_x64_cflinuxfs4_66f53248.tgz] (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:40.847840] -----> Installing binaries (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:40.847898] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:40.847909] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:40.847912] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:40.848029] -----> Installing node 24.13.0 (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:40.848104] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/2f5692219fecc3eee6e6d507a6bfe7b9/node_24.13.0_linux_x64_cflinuxfs4_a816dee1.tgz] (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:42.742673] Using default npm version: 11.6.2 (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:42.742689] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:42.742780] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/e3a39aedd1236924d69cc2d0637a8ed2/yarn_1.22.22_linux_noarch_any-stack_4911d0a6.tgz] (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.007225] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.007251] -----> Creating runtime environment (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008803] NODE_ENV=production (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008820] NODE_HOME=/tmp/contents3254114810/deps/0/node (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008824] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008827] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008829] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008831] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008905] -----> Building dependencies (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008919] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008922] Rebuilding any native modules (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.425270] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.482654] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.842775] up to date in 297ms (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.842907] 4 packages are looking for funding (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.842952] run `npm fund` for details (STDOUT, STG)#
+#2026 05 07 16:15:45.692#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9621#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:44.308088] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 05 07 16:15:55.712#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9628#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:51.962763] Exit status 0 (STDOUT, STG)#
+#2026 05 07 16:15:55.712#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9628#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:51.962795] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 05 07 16:15:55.712#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9628#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:51.962820] Uploading droplet... (STDOUT, STG)#
+#2026 05 07 16:15:55.712#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9628#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:51.962849] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 05 07 16:15:55.712#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9628#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:51.978073] Uploaded build artifacts cache (228B) (STDOUT, STG)#
+#2026 05 07 16:15:55.712#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9628#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:52.557090] Creating droplet for app with guid 3445ac99-ca34-416b-9f6d-3c4c92ed03fc (STDOUT, API)#
+#2026 05 07 16:16:05.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9629#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:56.621623] Uploaded droplet (58.4M) (STDOUT, STG)#
+#2026 05 07 16:16:05.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9629#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:56.637024] Uploading complete (STDOUT, STG)#
+#2026 05 07 16:16:05.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9629#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:57.077570] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance ad57dbf7-bfce-4cb9-9d52-f45c4cc0b9c3 (STDOUT, STG)#
+#2026 05 07 16:16:05.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9629#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:57.077606] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance ad57dbf7-bfce-4cb9-9d52-f45c4cc0b9c3 (STDOUT, STG)#
+#2026 05 07 16:16:05.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9629#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:57.132170] Staging complete for build ad57dbf7-bfce-4cb9-9d52-f45c4cc0b9c3 (STDOUT, API)#
+#2026 05 07 16:16:05.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9629#
+[PollStageAppStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:58.988699] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance ad57dbf7-bfce-4cb9-9d52-f45c4cc0b9c3 (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:08.191454] Updated app with guid 3445ac99-ca34-416b-9f6d-3c4c92ed03fc ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:08.278756] Updating process: "web" (STDOUT, API)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:25.995722] Uploading app package for app with guid 3445ac99-ca34-416b-9f6d-3c4c92ed03fc (STDOUT, API)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:26.193689] Updated app with guid 3445ac99-ca34-416b-9f6d-3c4c92ed03fc ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:35.828960] Creating build for app with guid 3445ac99-ca34-416b-9f6d-3c4c92ed03fc (STDOUT, API)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:36.312041] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:36.362403] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:36.362471] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance ad57dbf7-bfce-4cb9-9d52-f45c4cc0b9c3 (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:36.824259] Security group rules were updated (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:36.893190] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance ad57dbf7-bfce-4cb9-9d52-f45c4cc0b9c3 (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.308471] Downloading app package... (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.308471] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.459438] Downloaded build artifacts cache (227B) (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.617991] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.687913] -----> Nodejs Buildpack version 1.8.44 (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.795337] -----> Bootstrapping python (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.795362] -----> Installing python 3.11.14 (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:37.795367] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/b5e0345ae0ae1932e7d56fffaa49a487/python_3.11.14_linux_x64_cflinuxfs4_66f53248.tgz] (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:40.847840] -----> Installing binaries (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:40.847898] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:40.847909] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:40.847912] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:40.848029] -----> Installing node 24.13.0 (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:40.848104] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/2f5692219fecc3eee6e6d507a6bfe7b9/node_24.13.0_linux_x64_cflinuxfs4_a816dee1.tgz] (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:42.742673] Using default npm version: 11.6.2 (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:42.742689] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:42.742780] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/e3a39aedd1236924d69cc2d0637a8ed2/yarn_1.22.22_linux_noarch_any-stack_4911d0a6.tgz] (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.007225] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.007251] -----> Creating runtime environment (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008803] NODE_ENV=production (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008820] NODE_HOME=/tmp/contents3254114810/deps/0/node (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008824] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008827] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008829] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008831] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008905] -----> Building dependencies (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008919] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.008922] Rebuilding any native modules (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.425270] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.482654] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.842775] up to date in 297ms (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.842907] 4 packages are looking for funding (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:43.842952] run `npm fund` for details (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:44.308088] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:51.962763] Exit status 0 (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:51.962795] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:51.962820] Uploading droplet... (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:51.962849] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:51.978073] Uploaded build artifacts cache (228B) (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:52.557090] Creating droplet for app with guid 3445ac99-ca34-416b-9f6d-3c4c92ed03fc (STDOUT, API)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:56.621623] Uploaded droplet (58.4M) (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:56.637024] Uploading complete (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:57.077570] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance ad57dbf7-bfce-4cb9-9d52-f45c4cc0b9c3 (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:57.077606] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance ad57dbf7-bfce-4cb9-9d52-f45c4cc0b9c3 (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:57.132170] Staging complete for build ad57dbf7-bfce-4cb9-9d52-f45c4cc0b9c3 (STDOUT, API)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:15:58.988699] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance ad57dbf7-bfce-4cb9-9d52-f45c4cc0b9c3 (STDOUT, STG)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:05.849893] Updated app with guid 3445ac99-ca34-416b-9f6d-3c4c92ed03fc ({:droplet_guid=>"ea613944-449e-4b50-a032-466bbb979c5d"}) (STDOUT, API)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:06.485411] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 7a46a8aa-41f5-464f-bc76-bce6fb522dee (STDOUT, CELL)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:06.916011] Security group rules were updated (STDOUT, CELL)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:06.994641] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 7a46a8aa-41f5-464f-bc76-bce6fb522dee (STDOUT, CELL)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:10.500066] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:10.648999] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:10.972549] > start (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:10.972578] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094753] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094775] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094779] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094782] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094789] "name": "HospitalManagement-db", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094795] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094798] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094800] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094803] "schema": "49ADCA3151B34B979857475E98ECB679", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094805] "database_id": "b7401ea2-9fc5-475e-835f-715a6a9e1894", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094811] "user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_RT", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094816] "hdi_user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_DT" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094820] }, (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094823] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094825] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094828] "database", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094830] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094833] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094835] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094838] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:15.881#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8479#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:11.094840] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:25.873#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9646#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.184992] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:25.873#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9646#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185205] Deployment started at 2026-05-07 16:16:17 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:25.873#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9646#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185389] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:25.873#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9646#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185419] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:25.873#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9646#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185424] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:25.873#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9646#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185431] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:25.873#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9646#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185453] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:25.873#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9646#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185814] Deployment ended at 2026-05-07 16:16:17 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:25.873#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9646#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185960] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:16:25.873#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9646#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.186453] (6s 183ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:25.873#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9646#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.255493] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:25.873#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9646#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.601617] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 7a46a8aa-41f5-464f-bc76-bce6fb522dee (STDOUT, CELL)#
+#2026 05 07 16:16:25.873#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9646#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.601647] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 7a46a8aa-41f5-464f-bc76-bce6fb522dee (STDOUT, CELL)#
+#2026 05 07 16:16:25.873#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9646#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:19.586014] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 7a46a8aa-41f5-464f-bc76-bce6fb522dee (STDOUT, CELL)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.184992] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185205] Deployment started at 2026-05-07 16:16:17 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185389] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185419] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185424] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185431] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185453] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185814] Deployment ended at 2026-05-07 16:16:17 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.185960] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.186453] (6s 183ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.255493] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.601617] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 7a46a8aa-41f5-464f-bc76-bce6fb522dee (STDOUT, CELL)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:17.601647] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 7a46a8aa-41f5-464f-bc76-bce6fb522dee (STDOUT, CELL)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:19.586014] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 7a46a8aa-41f5-464f-bc76-bce6fb522dee (STDOUT, CELL)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:29.598110] Cell c839c7b1-088e-41af-b9b7-66256aacd457 creating container for instance cd4b3183-cfc1-4f4b-8644-59b9d6153a9b (STDOUT, CELL)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:30.120569] Security group rules were updated (STDOUT, CELL)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:30.185330] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully created container for instance cd4b3183-cfc1-4f4b-8644-59b9d6153a9b (STDOUT, CELL)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:33.676263] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:33.827648] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.163645] > start (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.163672] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276274] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276343] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276354] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276363] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276366] "name": "HospitalManagement-db", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276372] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276375] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276377] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276379] "schema": "49ADCA3151B34B979857475E98ECB679", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276382] "database_id": "b7401ea2-9fc5-475e-835f-715a6a9e1894", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276385] "user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_RT", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276387] "hdi_user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_DT" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276389] }, (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276391] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276393] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276395] "database", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276397] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276399] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276400] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276402] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:35.997#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9659#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:34.276404] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:46.254#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9666#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.387336] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:46.254#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9666#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.387552] Deployment started at 2026-05-07 16:16:40 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:46.254#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9666#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.387801] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:46.254#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9666#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.387822] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:46.254#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9666#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.387825] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:46.254#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9666#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.387827] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:46.254#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9666#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.387841] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:46.254#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9666#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.388478] Deployment ended at 2026-05-07 16:16:40 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:46.254#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9666#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.388536] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:16:46.254#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9666#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.388918] (6s 193ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:46.254#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9666#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.462426] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:46.254#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9666#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:41.330705] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance cd4b3183-cfc1-4f4b-8644-59b9d6153a9b (STDOUT, CELL)#
+#2026 05 07 16:16:46.254#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9666#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:41.330738] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance cd4b3183-cfc1-4f4b-8644-59b9d6153a9b (STDOUT, CELL)#
+#2026 05 07 16:16:46.254#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9666#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:43.026130] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance cd4b3183-cfc1-4f4b-8644-59b9d6153a9b (STDOUT, CELL)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.387336] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.387552] Deployment started at 2026-05-07 16:16:40 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.387801] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.387822] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.387825] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.387827] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.387841] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.388478] Deployment ended at 2026-05-07 16:16:40 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.388536] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.388918] (6s 193ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:40.462426] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:41.330705] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance cd4b3183-cfc1-4f4b-8644-59b9d6153a9b (STDOUT, CELL)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:41.330738] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance cd4b3183-cfc1-4f4b-8644-59b9d6153a9b (STDOUT, CELL)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:43.026130] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance cd4b3183-cfc1-4f4b-8644-59b9d6153a9b (STDOUT, CELL)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:48.246510] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 7658f420-9439-4371-a2f9-24b20047f990 (STDOUT, CELL)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:48.791790] Security group rules were updated (STDOUT, CELL)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:48.867507] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 7658f420-9439-4371-a2f9-24b20047f990 (STDOUT, CELL)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:52.629174] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:52.782523] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.117209] > start (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.117242] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231332] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231505] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231518] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231520] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231523] "name": "HospitalManagement-db", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231538] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231540] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231542] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231544] "schema": "49ADCA3151B34B979857475E98ECB679", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231549] "database_id": "b7401ea2-9fc5-475e-835f-715a6a9e1894", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231551] "user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_RT", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231553] "hdi_user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_DT" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231559] }, (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231561] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231562] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231564] "database", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231565] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231567] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231568] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231570] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:16:56.182#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9669#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:53.231572] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:06.236#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8505#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.326138] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:06.236#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8505#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.326581] Deployment started at 2026-05-07 16:16:59 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:06.236#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8505#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.326898] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:06.236#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8505#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.326922] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:06.236#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8505#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.326926] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:06.236#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8505#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.326928] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:06.236#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8505#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.326939] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:06.236#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8505#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.327293] Deployment ended at 2026-05-07 16:16:59 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:06.236#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8505#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.327426] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:17:06.236#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8505#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.327762] (6s 179ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:06.236#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8505#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.400347] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:06.236#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8505#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.779786] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 7658f420-9439-4371-a2f9-24b20047f990 (STDOUT, CELL)#
+#2026 05 07 16:17:06.236#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8505#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.779825] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 7658f420-9439-4371-a2f9-24b20047f990 (STDOUT, CELL)#
+#2026 05 07 16:17:06.236#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-8505#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:01.710021] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 7658f420-9439-4371-a2f9-24b20047f990 (STDOUT, CELL)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.326138] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.326581] Deployment started at 2026-05-07 16:16:59 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.326898] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.326922] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.326926] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.326928] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.326939] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.327293] Deployment ended at 2026-05-07 16:16:59 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.327426] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.327762] (6s 179ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.400347] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.779786] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 7658f420-9439-4371-a2f9-24b20047f990 (STDOUT, CELL)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:16:59.779825] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 7658f420-9439-4371-a2f9-24b20047f990 (STDOUT, CELL)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:01.710021] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 7658f420-9439-4371-a2f9-24b20047f990 (STDOUT, CELL)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:09.789612] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 creating container for instance af0d87a9-0597-44e4-8415-76fee736cdfd (STDOUT, CELL)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:10.338301] Security group rules were updated (STDOUT, CELL)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:10.403883] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully created container for instance af0d87a9-0597-44e4-8415-76fee736cdfd (STDOUT, CELL)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:13.829364] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:13.981527] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.320414] > start (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.320432] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438624] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438825] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438839] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438893] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438916] "name": "HospitalManagement-db", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438933] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438940] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438944] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438948] "schema": "49ADCA3151B34B979857475E98ECB679", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438951] "database_id": "b7401ea2-9fc5-475e-835f-715a6a9e1894", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438953] "user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_RT", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438961] "hdi_user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_DT" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438962] }, (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438971] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438973] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438975] "database", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438982] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438984] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438988] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438990] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:16.568#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9689#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:14.438992] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:26.430#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9695#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.358602] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:26.430#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9695#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.358848] Deployment started at 2026-05-07 16:17:21 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:26.430#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9695#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.359015] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:26.430#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9695#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.359040] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:26.430#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9695#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.359043] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:26.430#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9695#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.359057] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:26.430#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9695#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.359060] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:26.430#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9695#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.359484] Deployment ended at 2026-05-07 16:17:21 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:26.430#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9695#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.359669] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:17:26.430#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9695#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.360208] (7s 8ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:26.430#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9695#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.435193] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:17:26.430#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9695#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.830643] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 stopping instance af0d87a9-0597-44e4-8415-76fee736cdfd (STDOUT, CELL)#
+#2026 05 07 16:17:26.430#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9695#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.830790] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 destroying container for instance af0d87a9-0597-44e4-8415-76fee736cdfd (STDOUT, CELL)#
+#2026 05 07 16:17:26.430#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-9695#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:24.223987] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully destroyed container for instance af0d87a9-0597-44e4-8415-76fee736cdfd (STDOUT, CELL)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.358602] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.358848] Deployment started at 2026-05-07 16:17:21 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.359015] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.359040] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.359043] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.359057] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.359060] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.359484] Deployment ended at 2026-05-07 16:17:21 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.359669] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.360208] (7s 8ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.435193] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.830643] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 stopping instance af0d87a9-0597-44e4-8415-76fee736cdfd (STDOUT, CELL)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:21.830790] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 destroying container for instance af0d87a9-0597-44e4-8415-76fee736cdfd (STDOUT, CELL)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:17:24.223987] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully destroyed container for instance af0d87a9-0597-44e4-8415-76fee736cdfd (STDOUT, CELL)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:12.005960] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 22a2821d-1b0b-479c-8bd3-ee68eb853530 (STDOUT, CELL)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:12.427744] Security group rules were updated (STDOUT, CELL)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:12.491172] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 22a2821d-1b0b-479c-8bd3-ee68eb853530 (STDOUT, CELL)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:15.722357] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:15.873013] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.255871] > start (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.255897] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.365776] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.365991] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366016] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366019] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366023] "name": "HospitalManagement-db", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.771#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366028] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366033] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366035] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366039] "schema": "49ADCA3151B34B979857475E98ECB679", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366041] "database_id": "b7401ea2-9fc5-475e-835f-715a6a9e1894", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366044] "user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_RT", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366050] "hdi_user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_DT" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366052] }, (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366057] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366060] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366062] "database", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366063] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366065] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366067] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366069] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:19.772#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-3#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:16.366071] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:29.750#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-10#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.466367] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:29.750#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-10#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.466669] Deployment started at 2026-05-07 16:21:22 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:29.750#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-10#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.466878] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:29.750#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-10#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.466891] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:29.750#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-10#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.466896] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:29.750#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-10#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.466898] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:29.750#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-10#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.466908] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:29.750#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-10#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.467305] Deployment ended at 2026-05-07 16:21:22 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:29.750#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-10#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.467485] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:21:29.750#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-10#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.467748] (6s 180ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:29.750#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-10#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.538359] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:29.750#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-10#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:23.034498] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 22a2821d-1b0b-479c-8bd3-ee68eb853530 (STDOUT, CELL)#
+#2026 05 07 16:21:29.750#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-10#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:23.034530] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 22a2821d-1b0b-479c-8bd3-ee68eb853530 (STDOUT, CELL)#
+#2026 05 07 16:21:29.750#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-10#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:24.811108] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 22a2821d-1b0b-479c-8bd3-ee68eb853530 (STDOUT, CELL)#
+#2026 05 07 16:21:40.137#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.466367] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.137#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.466669] Deployment started at 2026-05-07 16:21:22 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.137#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.466878] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.137#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.466891] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.137#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.466896] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.137#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.466898] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.137#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.466908] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.137#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.467305] Deployment ended at 2026-05-07 16:21:22 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.137#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.467485] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:21:40.137#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.467748] (6s 180ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.137#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:22.538359] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.137#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:23.034498] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 22a2821d-1b0b-479c-8bd3-ee68eb853530 (STDOUT, CELL)#
+#2026 05 07 16:21:40.137#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:23.034530] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 22a2821d-1b0b-479c-8bd3-ee68eb853530 (STDOUT, CELL)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:24.811108] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 22a2821d-1b0b-479c-8bd3-ee68eb853530 (STDOUT, CELL)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:32.317291] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 0c564d37-2c08-4906-8394-958072defa83 (STDOUT, CELL)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:32.821532] Security group rules were updated (STDOUT, CELL)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:32.900756] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 0c564d37-2c08-4906-8394-958072defa83 (STDOUT, CELL)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:38.793092] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:38.946344] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.279180] > start (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.279195] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395132] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395375] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395396] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395402] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395408] "name": "HospitalManagement-db", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395417] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395422] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395428] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395432] "schema": "49ADCA3151B34B979857475E98ECB679", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395436] "database_id": "b7401ea2-9fc5-475e-835f-715a6a9e1894", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395441] "user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_RT", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395478] "hdi_user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_DT" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395482] }, (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395490] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395494] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395498] "database", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395501] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395504] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395511] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395514] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:40.138#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-17#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:39.395517] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:49.893#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-30#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.519186] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:49.893#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-30#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.519445] Deployment started at 2026-05-07 16:21:45 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:49.893#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-30#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.519705] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:49.893#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-30#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.519713] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:49.893#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-30#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.519718] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:49.893#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-30#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.519721] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:49.893#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-30#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.519722] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:49.893#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-30#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.520183] Deployment ended at 2026-05-07 16:21:45 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:49.893#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-30#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.520320] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:21:49.893#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-30#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.520668] (6s 210ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:49.893#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-30#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.593232] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:21:49.893#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-30#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:46.360434] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 0c564d37-2c08-4906-8394-958072defa83 (STDOUT, CELL)#
+#2026 05 07 16:21:49.893#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-30#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:46.360491] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 0c564d37-2c08-4906-8394-958072defa83 (STDOUT, CELL)#
+#2026 05 07 16:22:00.223#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.519186] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.519445] Deployment started at 2026-05-07 16:21:45 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.519705] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.519713] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.519718] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.519721] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.519722] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.520183] Deployment ended at 2026-05-07 16:21:45 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.520320] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.520668] (6s 210ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:45.593232] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:46.360434] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 0c564d37-2c08-4906-8394-958072defa83 (STDOUT, CELL)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:46.360491] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 0c564d37-2c08-4906-8394-958072defa83 (STDOUT, CELL)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:50.162964] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 0c564d37-2c08-4906-8394-958072defa83 (STDOUT, CELL)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:50.844951] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 7dc8c3d8-3713-4e87-ac89-c2fcf229b781 (STDOUT, CELL)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:51.288231] Security group rules were updated (STDOUT, CELL)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:51.360040] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 7dc8c3d8-3713-4e87-ac89-c2fcf229b781 (STDOUT, CELL)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:54.939209] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.094987] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.477483] > start (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.477505] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587600] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587712] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587728] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587730] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587733] "name": "HospitalManagement-db", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587737] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587741] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587743] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587746] "schema": "49ADCA3151B34B979857475E98ECB679", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587748] "database_id": "b7401ea2-9fc5-475e-835f-715a6a9e1894", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587754] "user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_RT", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587756] "hdi_user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_DT" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587759] }, (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587761] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587763] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587765] "database", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587767] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587769] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587770] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587772] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:00.224#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-37#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:21:55.587774] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:10.256#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.697743] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:10.256#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.697881] Deployment started at 2026-05-07 16:22:01 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:10.256#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.698190] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:10.256#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.698216] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:10.256#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.698219] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:10.256#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.698221] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:10.256#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.698224] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:10.256#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.698539] Deployment ended at 2026-05-07 16:22:01 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:10.256#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.698692] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:22:10.256#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.699028] (6s 191ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:10.256#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.769561] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:10.256#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:02.959672] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 7dc8c3d8-3713-4e87-ac89-c2fcf229b781 (STDOUT, CELL)#
+#2026 05 07 16:22:10.256#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:02.959724] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 7dc8c3d8-3713-4e87-ac89-c2fcf229b781 (STDOUT, CELL)#
+#2026 05 07 16:22:10.256#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:07.498914] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 7dc8c3d8-3713-4e87-ac89-c2fcf229b781 (STDOUT, CELL)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.697743] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.697881] Deployment started at 2026-05-07 16:22:01 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.698190] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.698216] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.698219] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.698221] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.698224] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.698539] Deployment ended at 2026-05-07 16:22:01 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.698692] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.699028] (6s 191ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:01.769561] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:02.959672] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 7dc8c3d8-3713-4e87-ac89-c2fcf229b781 (STDOUT, CELL)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:02.959724] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 7dc8c3d8-3713-4e87-ac89-c2fcf229b781 (STDOUT, CELL)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:07.498914] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 7dc8c3d8-3713-4e87-ac89-c2fcf229b781 (STDOUT, CELL)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:12.467415] Cell c839c7b1-088e-41af-b9b7-66256aacd457 creating container for instance 0d3d9ee8-81bf-4595-8ebc-1df8a92b0e67 (STDOUT, CELL)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:12.911109] Security group rules were updated (STDOUT, CELL)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:12.975735] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully created container for instance 0d3d9ee8-81bf-4595-8ebc-1df8a92b0e67 (STDOUT, CELL)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:16.450569] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:16.604562] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:16.938766] > start (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:16.938790] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053091] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053277] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053290] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053293] { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053296] "name": "HospitalManagement-db", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053299] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053301] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053302] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053305] "schema": "49ADCA3151B34B979857475E98ECB679", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053309] "database_id": "b7401ea2-9fc5-475e-835f-715a6a9e1894", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053312] "user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_RT", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053315] "hdi_user": "49ADCA3151B34B979857475E98ECB679_0KD0SIE63MS4C21HK2Z43KOD9_DT" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053317] }, (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053318] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053323] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053324] "database", (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053326] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053328] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053330] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053331] ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:20.272#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-41#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:17.053333] } (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:30.292#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-53#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:23.172619] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.13.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:30.292#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-53#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:23.172855] Deployment started at 2026-05-07 16:22:23 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:30.292#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-53#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:23.173045] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:30.292#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-53#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:23.173064] Detection of server version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:30.292#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-53#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:23.173067] Detection of cloud version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:30.292#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-53#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:23.173069] Detection of container API version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:30.292#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-53#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:23.173085] Detection of HDI version failed; root cause: Could not connect to any host: [ b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443 -  ] (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:30.292#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-53#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:23.173381] Deployment ended at 2026-05-07 16:22:23 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:30.292#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-53#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:23.173642] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 05 07 16:22:30.292#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-53#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:23.173882] (6s 203ms) (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:30.292#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-53#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:23.243993] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 05 07 16:22:30.292#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-53#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:23.611735] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance 0d3d9ee8-81bf-4595-8ebc-1df8a92b0e67 (STDOUT, CELL)#
+#2026 05 07 16:22:30.292#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-53#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:23.611761] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance 0d3d9ee8-81bf-4595-8ebc-1df8a92b0e67 (STDOUT, CELL)#
+#2026 05 07 16:22:30.292#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-db-deployer#flowable-async-job-executor-thread-53#
+[PollExecuteTaskStatusExecution] 3445ac99-ca34-416b-9f6d-3c4c92ed03fc [2026-05-07T16:22:25.267649] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance 0d3d9ee8-81bf-4595-8ebc-1df8a92b0e67 (STDOUT, CELL)#

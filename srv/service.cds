@@ -47,10 +47,13 @@ service HospitalService @(requires: 'authenticated-user') {
     ]) as projection on db.Bills;
 }
 
-// using { hr.hospital as db } from '../db/schema';
+
 
 // service HospitalService{
-
+//     function getUserInfo() returns {
+//         isAdmin : Boolean;
+//         isUser  : Boolean;
+//     };
 //     entity Patients as projection on db.Patients;
 //     entity Doctors as projection on db.Doctors;
 //     entity Appointments as projection on db.Appointments;

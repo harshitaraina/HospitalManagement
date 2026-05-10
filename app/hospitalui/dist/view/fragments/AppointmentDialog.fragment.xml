@@ -96,6 +96,54 @@
                         </Table>
                     </content>
                 </Panel>
+                <Panel
+                    id="billPanel"
+                    headerText="Bill Details"
+                    class="sapUiMediumMarginTop"
+                    visible="false">
+                    <content>
+                        <f:SimpleForm
+                            layout="ResponsiveGridLayout"
+                            editable="false"
+                            labelSpanXL="3"
+                            labelSpanL="3"
+                            labelSpanM="4"
+                            labelSpanS="12"
+                            adjustLabelSpan="false"
+                            columnsXL="1"
+                            columnsL="1"
+                            columnsM="1">
+
+                            <Label text="Bill Date" />
+                            <Text text="{appointment>/treatment/bill/billDate}" />
+
+                            <Label text="Consultation Charge" />
+                            <Text text="{appointment>/treatment/bill/consultationCharge}" />
+
+                            <Label text="Medicine Charge" />
+                            <Text text="{appointment>/treatment/bill/medicineCharge}" />
+
+                            <Label text="Room Charge" />
+                            <Text text="{appointment>/treatment/bill/roomCharge}" />
+
+                            <Label text="Other Charge" />
+                            <Text text="{appointment>/treatment/bill/otherCharge}" />
+
+                            <Label text="Total Amount" />
+                            <Text text="{appointment>/treatment/bill/totalAmount}" />
+
+                            <Label text="Payment Status" />
+                            <Text text="{appointment>/treatment/bill/paymentStatus}" />
+
+                            <Label text="Payment Date" />
+                            <Text text="{appointment>/treatment/bill/paymentDate}" />
+
+                            <Label text="Remarks" />
+                            <Text text="{appointment>/treatment/bill/remarks}" />
+                        </f:SimpleForm>
+                    </content>
+                </Panel>
+
 
                 <MessageStrip id="noTreatmentStrip" text="No treatment available for this appointment." type="Information" showIcon="true" visible="false" class="sapUiMediumMarginTop" />
             </VBox>

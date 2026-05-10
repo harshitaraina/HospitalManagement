@@ -1,0 +1,162 @@
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:15:10.877069] Updated app with guid 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:15:10.973737] Updating process: "web" (STDOUT, API)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:15:46.788803] Uploading app package for app with guid 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d (STDOUT, API)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:15:46.990238] Updated app with guid 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:16.102199] Stopping app with guid 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d (STDOUT, API)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:16.137381] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance b235d512-2021-4160-453c-ebe8 (STDOUT, CELL)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:16.327225] Creating build for app with guid 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d (STDOUT, API)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:16.739343] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:16.791917] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:16.792098] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 8f785224-c12c-4f78-925a-803f29e85341 (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:17.303121] Security group rules were updated (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:17.382763] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 8f785224-c12c-4f78-925a-803f29e85341 (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:17.612371] Downloading app package... (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:17.612556] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:17.749405] Downloaded build artifacts cache (225B) (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:21.064143] Downloaded app package (44.3M) (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:21.142254] -----> Nodejs Buildpack version 1.8.44 (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:21.339583] Exit status 0 (STDOUT, CELL/SSHD)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:22.237364] -----> Bootstrapping python (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:22.237386] -----> Installing python 3.11.14 (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:22.237531] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/b5e0345ae0ae1932e7d56fffaa49a487/python_3.11.14_linux_x64_cflinuxfs4_66f53248.tgz] (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:25.386739] -----> Installing binaries (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:25.386773] engines.node (package.json): >=20 (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:25.386780] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:25.386786] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:25.386816] -----> Installing node 24.13.0 (STDOUT, STG)#
+#2026 05 07 16:16:25.928#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-8054#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:25.387011] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/2f5692219fecc3eee6e6d507a6bfe7b9/node_24.13.0_linux_x64_cflinuxfs4_a816dee1.tgz] (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:27.319142] Using default npm version: 11.6.2 (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:27.319164] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:27.319225] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/e3a39aedd1236924d69cc2d0637a8ed2/yarn_1.22.22_linux_noarch_any-stack_4911d0a6.tgz] (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:27.594003] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:27.594037] -----> Creating runtime environment (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:27.596018] NODE_ENV=production (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:27.596048] NODE_HOME=/tmp/contents4199254158/deps/0/node (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:27.596058] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:27.596065] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:27.596069] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:27.596073] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:27.596076] -----> Building dependencies (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:27.596080] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:27.596099] Rebuilding any native modules (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:28.501744] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:28.564442] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:29.993057] removed 18 packages in 1s (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:29.993282] 134 packages are looking for funding (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:29.993298] run `npm fund` for details (STDOUT, STG)#
+#2026 05 07 16:16:35.996#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9657#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:32.721628] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 05 07 16:16:56.193#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9672#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:47.836005] Exit status 0 (STDOUT, STG)#
+#2026 05 07 16:16:56.193#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9672#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:47.836063] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 05 07 16:16:56.193#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9672#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:47.836132] Uploading droplet... (STDOUT, STG)#
+#2026 05 07 16:16:56.193#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9672#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:47.836138] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 05 07 16:16:56.193#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9672#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:47.852349] Uploaded build artifacts cache (227B) (STDOUT, STG)#
+#2026 05 07 16:16:56.193#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9672#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:48.765755] Creating droplet for app with guid 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d (STDOUT, API)#
+#2026 05 07 16:16:56.193#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9672#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:50.858001] Uploaded droplet (91.4M) (STDOUT, STG)#
+#2026 05 07 16:16:56.193#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9672#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:50.883350] Uploading complete (STDOUT, STG)#
+#2026 05 07 16:16:56.193#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9672#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:52.047704] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 8f785224-c12c-4f78-925a-803f29e85341 (STDOUT, STG)#
+#2026 05 07 16:16:56.193#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9672#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:52.047752] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 8f785224-c12c-4f78-925a-803f29e85341 (STDOUT, STG)#
+#2026 05 07 16:16:56.193#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9672#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:52.108436] Staging complete for build 8f785224-c12c-4f78-925a-803f29e85341 (STDOUT, API)#
+#2026 05 07 16:16:56.193#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9672#
+[PollStageAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:55.639544] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 8f785224-c12c-4f78-925a-803f29e85341 (STDOUT, STG)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:56.282932] Updated app with guid 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d ({:droplet_guid=>"062ad35d-f179-4ff3-a4c2-f5ce5f2585b8"}) (STDOUT, API)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:56.533475] Creating revision for app with guid 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d (STDOUT, API)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:56.567016] Starting app with guid 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d (STDOUT, API)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:56.938732] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance ed6983c5-be51-476b-4a81-8840 (STDOUT, CELL)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:57.436285] Security group rules were updated (STDOUT, CELL)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:57.497459] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance ed6983c5-be51-476b-4a81-8840 (STDOUT, CELL)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:16:57.897855] Downloading droplet... (STDOUT, CELL)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:04.069587] Downloaded droplet (91.4M) (STDOUT, CELL)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:04.069702] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:04.142625] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:04.296232] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:04.617238] > HospitalManagement@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:04.617269] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:04.938157] {"level":"info","logger":"cds","timestamp":"2026-05-07T16:17:04.937Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"01bc2f80-7f7f-40fe-9687-d7d6397c5f8d","component_name":"HospitalManagement-srv","component_instance":0,"source_instance":0,"organization_name":"cf5527a5trial","organization_id":"9abcc3f1-0ec5-49ee-ac40-4105ddd0d35a","space_name":"dev","space_id":"27bb3c3a-eb2e-406f-9333-d8da11f1275d","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:04.938489] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:05.116558] {"level":"info","logger":"cds","timestamp":"2026-05-07T16:17:05.115Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"01bc2f80-7f7f-40fe-9687-d7d6397c5f8d","component_name":"HospitalManagement-srv","component_instance":0,"source_instance":0,"organization_name":"cf5527a5trial","organization_id":"9abcc3f1-0ec5-49ee-ac40-4105ddd0d35a","space_name":"dev","space_id":"27bb3c3a-eb2e-406f-9333-d8da11f1275d","msg":"connect to db > hana {\n  database_id: 'b7401ea2-9fc5-475e-835f-715a6a9e1894',\n  host: 'b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com',\n  port: '443',\n  driver: 'com.sap.db.jdbc.Driver',\n  url: 'jdbc:sap://b7401ea2-9fc5-475e-835f-715a6a9e1894.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=49ADCA3151B34B979857475E98ECB679',\n  schema: '49ADCA3151B34B979857475E98ECB679',\n  certificate: '...',\n  hdi_user: '49ADCA3151B34B979857475E98ECB679_BTO7SFKT5XGCBVCELBEURWX8Y_DT',\n  hdi_password: '...',\n  user: '49ADCA3151B34B979857475E98ECB679_BTO7SFKT5XGCBVCELBEURWX8Y_RT',\n  password: '...'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:05.143327] {"level":"info","logger":"cds","timestamp":"2026-05-07T16:17:05.143Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"01bc2f80-7f7f-40fe-9687-d7d6397c5f8d","component_name":"HospitalManagement-srv","component_instance":0,"source_instance":0,"organization_name":"cf5527a5trial","organization_id":"9abcc3f1-0ec5-49ee-ac40-4105ddd0d35a","space_name":"dev","space_id":"27bb3c3a-eb2e-406f-9333-d8da11f1275d","msg":"using auth strategy { kind: 'xsuaa' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:05.186411] {"level":"info","logger":"cds","timestamp":"2026-05-07T16:17:05.186Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"01bc2f80-7f7f-40fe-9687-d7d6397c5f8d","component_name":"HospitalManagement-srv","component_instance":0,"source_instance":0,"organization_name":"cf5527a5trial","organization_id":"9abcc3f1-0ec5-49ee-ac40-4105ddd0d35a","space_name":"dev","space_id":"27bb3c3a-eb2e-406f-9333-d8da11f1275d","msg":"serving HospitalService {\n  at: [ '/odata/v4/hospital' ],\n  decl: 'srv/csn.json:1071',\n  impl: 'srv/service.js'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:05.193287] {"level":"info","logger":"cds","timestamp":"2026-05-07T16:17:05.192Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"01bc2f80-7f7f-40fe-9687-d7d6397c5f8d","component_name":"HospitalManagement-srv","component_instance":0,"source_instance":0,"organization_name":"cf5527a5trial","organization_id":"9abcc3f1-0ec5-49ee-ac40-4105ddd0d35a","space_name":"dev","space_id":"27bb3c3a-eb2e-406f-9333-d8da11f1275d","msg":"server listening on { url: 'http://localhost:8080' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 07 16:17:06.211#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9680#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:05.194016] {"level":"info","logger":"cds","timestamp":"2026-05-07T16:17:05.193Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"01bc2f80-7f7f-40fe-9687-d7d6397c5f8d","component_name":"HospitalManagement-srv","component_instance":0,"source_instance":0,"organization_name":"cf5527a5trial","organization_id":"9abcc3f1-0ec5-49ee-ac40-4105ddd0d35a","space_name":"dev","space_id":"27bb3c3a-eb2e-406f-9333-d8da11f1275d","msg":"server v9.8.5 launched in 567 ms","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 07 16:17:16.210#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9685#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:06.933875] Container became healthy (STDOUT, CELL)#
+#2026 05 07 16:17:16.210#Z#DEBUG#df021595-4a2f-11f1-ad10-eeee0a946a32.HospitalManagement-srv#flowable-async-job-executor-thread-9685#
+[PollStartAppStatusExecution] 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d [2026-05-07T16:17:06.969734] Process became ready with guid 01bc2f80-7f7f-40fe-9687-d7d6397c5f8d payload: {"instance"=>"ed6983c5-be51-476b-4a81-8840", "index"=>0, "cell_id"=>"77283d80-dfa7-40ba-ba4e-265aef112085", "ready"=>true, "version"=>"6c3da933-3d06-42e0-9d4f-a9d585061937"} (STDOUT, API)#

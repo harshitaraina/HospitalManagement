@@ -29,26 +29,22 @@
     "start": "cds-serve",
     "start-local": "npm run generate-entry-point && npm run cds-watch",
     "generate-entry-point": "dev-cap-tools gen-entrypoint",
-    "cds-watch": "cds watch --open",
+    "cds-watch": "cds watch --profile hybrid --open",
+    "watch-hospitalui": "cds watch --profile hybrid --open hospitalui/index.html?sap-ui-xx-viewCache=false --livereload false",
     "undeploy": "cf undeploy HospitalManagement --delete-services --delete-service-keys --delete-service-brokers",
-    "deploy": "mbt build && cf deploy mta_archives/HospitalManagement_1.0.0.mtar",
-    "watch-hospitalui": "cds watch --open hospitalui/index.html?sap-ui-xx-viewCache=false --livereload false"
+    "deploy": "mbt build && cf deploy mta_archives/HospitalManagement_1.0.0.mtar"
   },
   "private": true,
   "cds": {
     "requires": {
-      "[production]": {
-        "db": "hana",
-        "auth": "xsuaa"
+      "db": {
+        "kind": "hana"
       },
-      "auth": {
-        "[development]": {
-          "kind": "dummy"
-        },
-        
-        "[production]": {
-          "kind": "xsuaa"
-        }
+      "[development]": {
+        "auth": "dummy"
+      },
+      "[production]": {
+        "auth": "xsuaa"
       },
       "Northwind_metadata": {
         "kind": "odata-v2",

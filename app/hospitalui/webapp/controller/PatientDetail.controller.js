@@ -23,6 +23,13 @@ sap.ui.define([
 
             this.getView().setModel(new JSONModel({}), "patient");
 
+            // imageModel with default image initially
+            const oImageModel = new JSONModel({
+                hospitalImage: sap.ui.require.toUrl("hospitalui/images/hospital.png"),
+                personImage: sap.ui.require.toUrl("hospitalui/images/default.png")
+            });
+            this.getView().setModel(oImageModel, "imageModel");
+
             const oRouter = this.getOwnerComponent().getRouter();
             oRouter.getRoute("RoutePatientDetail").attachPatternMatched(this._onObjectMatched, this);
 
@@ -35,89 +42,7 @@ sap.ui.define([
                 this._oAppointmentDialog = oDialog;
                 return oDialog;
             });
-            const sPhotoFileName = this.getView().getModel("patient").getProperty("/photoFileName");
-
-            const sImagePath = sPhotoFileName
-                ? sap.ui.require.toUrl("hospitalui/images/" + sPhotoFileName)
-                : sap.ui.require.toUrl("hospitalui/images/default.png");
-
-            const oImageModel = new sap.ui.model.json.JSONModel({
-                hospitalImage: sap.ui.require.toUrl("hospitalui/images/hospital.png"),
-                personImage: sImagePath
-            });
-
-            this.getView().setModel(oImageModel, "imageModel");
         },
-
-        // async _onObjectMatched(oEvent) {
-        //     const sPatientId = oEvent.getParameter("arguments").patientId;
-        //     const oModel = this.getOwnerComponent().getModel();
-        //     const oPatientModel = this.getView().getModel("patient");
-        //     const oDetailModel = this.getView().getModel("detail");
-
-        //     try {
-        //         const oPatient = await oModel.bindContext(`/Patients('${sPatientId}')`).requestObject();
-
-        //         const aAppointmentContexts = await oModel.bindList("/Appointments").requestContexts(0, 200);
-        //         const aDoctorContexts = await oModel.bindList("/Doctors").requestContexts(0, 200);
-        //         const aAdmissionContexts = await oModel.bindList("/Admissions").requestContexts(0, 200);
-        //         const aRoomContexts = await oModel.bindList("/Rooms").requestContexts(0, 200);
-
-        //         const aAppointments = aAppointmentContexts
-        //             .map((oCtx) => oCtx.getObject())
-        //             .filter((oApp) => oApp.patient_ID === sPatientId);
-
-        //         const mDoctors = {};
-        //         aDoctorContexts.forEach((oCtx) => {
-        //             const oDoctor = oCtx.getObject();
-        //             mDoctors[oDoctor.ID] = oDoctor;
-        //         });
-
-        //         const aAppointmentsWithDoctor = aAppointments.map((oApp) => ({
-        //             ...oApp,
-        //             doctor: mDoctors[oApp.doctor_ID] || {}
-        //         }));
-
-        //         const mRooms = {};
-        //         aRoomContexts.forEach((oCtx) => {
-        //             const oRoom = oCtx.getObject();
-        //             mRooms[oRoom.ID] = oRoom;
-        //         });
-
-        //         const aAdmissions = aAdmissionContexts
-        //             .map((oCtx) => oCtx.getObject())
-        //             .filter((oAdmission) => oAdmission.patient_ID === sPatientId)
-        //             .map((oAdmission) => ({
-        //                 ...oAdmission,
-        //                 room: mRooms[oAdmission.room_ID] || {}
-        //             }))
-        //             .sort((a, b) => new Date(b.admitDate) - new Date(a.admitDate));
-
-        //         oPatientModel.setData({
-        //             ...oPatient,
-        //             appointments: aAppointmentsWithDoctor,
-        //             admissions: aAdmissions
-        //         });
-
-        //         const sPhotoFileName = this.getView().getModel("patient").getProperty("/photoFileName");
-
-        //         const sImagePath = sPhotoFileName && sPhotoFileName.trim()
-        //             ? sap.ui.require.toUrl("hospitalui/images/" + sPhotoFileName.trim())
-        //             : sap.ui.require.toUrl("hospitalui/images/default.png");
-
-        //         this.getView().getModel("imageModel").setProperty("/personImage", sImagePath);
-                
-        //         const iTotal = aAppointmentsWithDoctor.length;
-        //         const iCompleted = aAppointmentsWithDoctor.filter((o) => o.status === "C").length;
-        //         const iBooked = aAppointmentsWithDoctor.filter((o) => o.status === "B").length;
-
-        //         oDetailModel.setProperty("/summary/totalAppointments", iTotal);
-        //         oDetailModel.setProperty("/summary/completedAppointments", iCompleted);
-        //         oDetailModel.setProperty("/summary/bookedAppointments", iBooked);
-        //     } catch (oError) {
-        //         console.error("Failed to load patient details:", oError);
-        //     }
-        // },
 
         async _onObjectMatched(oEvent) {
             const sPatientId = oEvent.getParameter("arguments").patientId;
@@ -151,7 +76,6 @@ sap.ui.define([
                             await oAdmissionBinding.requestObject();
 
                             const oAdmissionContext = oAdmissionBinding.getBoundContext();
-
                             const sToday = new Date().toISOString().split("T")[0];
 
                             oAdmissionContext.setProperty("dischargeDate", sToday);
@@ -180,7 +104,7 @@ sap.ui.define([
                 }
             );
         },
-        
+
         async _reloadPatientDetails(sPatientId) {
             const oModel = this.getOwnerComponent().getModel();
             const oPatientModel = this.getView().getModel("patient");
@@ -230,10 +154,13 @@ sap.ui.define([
                     admissions: aAdmissions
                 });
 
-                const sPhotoFileName = this.getView().getModel("patient").getProperty("/photoFileName");
-
-                const sImagePath = sPhotoFileName && sPhotoFileName.trim()
-                    ? sap.ui.require.toUrl("hospitalui/images/" + sPhotoFileName.trim())
+                // -------------------------------------------------------
+                // Image: use photoData (base64) if available,
+                //        else fall back to default.png
+                // -------------------------------------------------------
+                const sPhotoData = oPatient.photoData;
+                const sImagePath = sPhotoData && sPhotoData.trim()
+                    ? sPhotoData
                     : sap.ui.require.toUrl("hospitalui/images/default.png");
 
                 this.getView().getModel("imageModel").setProperty("/personImage", sImagePath);
@@ -245,6 +172,7 @@ sap.ui.define([
                 oDetailModel.setProperty("/summary/totalAppointments", iTotal);
                 oDetailModel.setProperty("/summary/completedAppointments", iCompleted);
                 oDetailModel.setProperty("/summary/bookedAppointments", iBooked);
+
             } catch (oError) {
                 console.error("Failed to reload patient details:", oError);
             }
@@ -286,7 +214,7 @@ sap.ui.define([
                     .find((oItem) => oItem.treatment_ID === oTreatment.ID) || null;
             }
 
-            const oDialogModel = new sap.ui.model.json.JSONModel({
+            const oDialogModel = new JSONModel({
                 ...oAppointment,
                 doctor: oDoctor,
                 treatment: oTreatment ? {
@@ -307,21 +235,10 @@ sap.ui.define([
             const oBillPanel = sap.ui.core.Fragment.byId(this.getView().getId(), "billPanel");
             const oNoTreatmentStrip = sap.ui.core.Fragment.byId(this.getView().getId(), "noTreatmentStrip");
 
-            if (oTreatmentPanel) {
-                oTreatmentPanel.setVisible(bHasTreatment);
-            }
-
-            if (oMedicinesPanel) {
-                oMedicinesPanel.setVisible(bHasTreatment);
-            }
-
-            if (oBillPanel) {
-                oBillPanel.setVisible(bHasBill);
-            }
-
-            if (oNoTreatmentStrip) {
-                oNoTreatmentStrip.setVisible(!bHasTreatment);
-            }
+            if (oTreatmentPanel) oTreatmentPanel.setVisible(bHasTreatment);
+            if (oMedicinesPanel) oMedicinesPanel.setVisible(bHasTreatment);
+            if (oBillPanel) oBillPanel.setVisible(bHasBill);
+            if (oNoTreatmentStrip) oNoTreatmentStrip.setVisible(!bHasTreatment);
 
             oDialog.open();
         },

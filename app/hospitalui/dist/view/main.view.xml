@@ -3,10 +3,12 @@
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m"
     xmlns:core="sap.ui.core"
+    xmlns:html="http://www.w3.org/1999/xhtml"
     displayBlock="true">
 
     <Page id="page" title="CAPM Project">
         <content>
+
 
             <HBox
                 alignItems="Center"

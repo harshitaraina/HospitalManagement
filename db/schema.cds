@@ -56,6 +56,7 @@ entity Patients : cuid, managed {
     emergencyContact  : String(15);
     isInsured         : Boolean;
     photoFileName     : String(100);
+    photoData         : LargeString;  // base64 image string
     appointments      : Association to many Appointments
                          on appointments.patient = $self;
     admissions        : Association to many Admissions

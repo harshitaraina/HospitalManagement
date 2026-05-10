@@ -32,6 +32,7 @@ sap.ui.define([
                 isUser: false
             });
 
+
             const oPatientFormModel = new JSONModel({
                 mode: "create",
                 dialogTitle: "Create Patient",
@@ -44,7 +45,9 @@ sap.ui.define([
                 address: "",
                 bloodGroup: "",
                 emergencyContact: "",
-                isInsured: false
+                isInsured: false,
+                photoPreview: "",
+                photoData: ""
             });
 
             this.getView().setModel(oPatientFormModel, "patientForm");
@@ -85,7 +88,7 @@ sap.ui.define([
                 oViewModel.setProperty("/isUser", true);
             }
         },
-
+        
         onPatientSelectionChange(oEvent) {
             const oListItem = oEvent.getParameter("listItem");
             const oContext = oListItem && oListItem.getBindingContext();
@@ -123,7 +126,9 @@ sap.ui.define([
                 address: "",
                 bloodGroup: "",
                 emergencyContact: "",
-                isInsured: false
+                isInsured: false,
+                photoPreview: "",
+                photoData: ""
             });
         },
 
@@ -159,11 +164,83 @@ sap.ui.define([
                 address: oPatient.address || "",
                 bloodGroup: oPatient.bloodGroup || "",
                 emergencyContact: oPatient.emergencyContact || "",
-                isInsured: !!oPatient.isInsured
+                isInsured: !!oPatient.isInsured,
+                photoPreview: oPatient.photoData || "",
+                photoData: oPatient.photoData || ""
             });
 
             const oDialog = await this._getPatientFormDialog();
             oDialog.open();
+        },
+
+        // -------------------------------------------------------
+        // Photo Upload Handler
+        // -------------------------------------------------------
+        onUploadPhotoPress() {
+            let oInput = document.getElementById("patientPhotoInput");
+            
+            if (!oInput) {
+                oInput = document.createElement("input");
+                oInput.type = "file";
+                oInput.id = "patientPhotoInput";
+                oInput.accept = "image/*";
+                oInput.style.display = "none";
+                document.body.appendChild(oInput);
+            }
+
+            oInput.onchange = (oEvent) => {
+                const oFile = oEvent.target.files[0];
+                if (!oFile) return;
+
+                if (oFile.size > 5 * 1024 * 1024) {
+                    MessageBox.warning("Image size should be less than 5MB.");
+                    return;
+                }
+
+                const oReader = new FileReader();
+                oReader.onload = (e) => {
+                    // Canvas se compress karo
+                    const oImg = new Image();
+                    oImg.onload = () => {
+                        const oCanvas = document.createElement("canvas");
+                        
+                        // Max 300x300 pixels
+                        const iMaxSize = 300;
+                        let iWidth = oImg.width;
+                        let iHeight = oImg.height;
+
+                        if (iWidth > iHeight) {
+                            if (iWidth > iMaxSize) {
+                                iHeight = Math.round(iHeight * iMaxSize / iWidth);
+                                iWidth = iMaxSize;
+                            }
+                        } else {
+                            if (iHeight > iMaxSize) {
+                                iWidth = Math.round(iWidth * iMaxSize / iHeight);
+                                iHeight = iMaxSize;
+                            }
+                        }
+
+                        oCanvas.width = iWidth;
+                        oCanvas.height = iHeight;
+
+                        const oCtx = oCanvas.getContext("2d");
+                        oCtx.drawImage(oImg, 0, 0, iWidth, iHeight);
+
+                        // 0.7 = 70% quality (size kaafi kam ho jaata hai)
+                        const sCompressed = oCanvas.toDataURL("image/jpeg", 0.7);
+
+                        const oModel = this.getView().getModel("patientForm");
+                        oModel.setProperty("/photoData", sCompressed);
+                        oModel.setProperty("/photoPreview", sCompressed);
+                    };
+                    oImg.src = e.target.result;
+                };
+                oReader.readAsDataURL(oFile);
+            };
+
+            oInput.value = "";
+            oInput.click();
         },
 
         async onSavePatientPress() {
@@ -189,7 +266,8 @@ sap.ui.define([
                         address: oData.address,
                         bloodGroup: oData.bloodGroup,
                         emergencyContact: oData.emergencyContact,
-                        isInsured: !!oData.isInsured
+                        isInsured: !!oData.isInsured,
+                        photoData: oData.photoData || ""
                     });
 
                     await oContext.created();
@@ -208,6 +286,7 @@ sap.ui.define([
                     oContext.setProperty("bloodGroup", oData.bloodGroup);
                     oContext.setProperty("emergencyContact", oData.emergencyContact);
                     oContext.setProperty("isInsured", !!oData.isInsured);
+                    oContext.setProperty("photoData", oData.photoData || "");
 
                     MessageToast.show("Patient updated successfully.");
                 }

@@ -32,6 +32,21 @@
 
                     <Label text="Insured" />
                     <CheckBox selected="{patientForm>/isInsured}" />
+
+                    <Label text="Patient Photo" />
+                    <VBox>
+                        <Button
+                            text="Upload Photo"
+                            icon="sap-icon://camera"
+                            press=".onUploadPhotoPress" />
+                        <Image
+                            src="{patientForm>/photoPreview}"
+                            width="100px"
+                            height="100px"
+                            class="sapUiSmallMarginTop"
+                            visible="{= !!%{patientForm>/photoPreview} }" />
+                    </VBox>
+
                 </f:SimpleForm>
             </VBox>
         </content>
